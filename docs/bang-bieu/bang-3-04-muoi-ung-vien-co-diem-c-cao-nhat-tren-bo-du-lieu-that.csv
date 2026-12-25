@@ -1,0 +1,11 @@
+﻿Hạng,Gói,Gói tham chiếu,Điểm A,Điểm C,Bổ sung
+1,beautifulsoup,beautifulsoup4,"0,9286","0,8124","0,2553"
+2,pyyamlp,pyyaml,"0,8571","0,8043","0,2900"
+3,websockets3,websockets,"0,9091","0,7876","0,2421"
+4,attr-s,attrs,"0,8333","0,7846","0,2846"
+4,numpyr,numpy,"0,8333","0,7846","0,2846"
+4,numpyt,numpy,"0,8333","0,7846","0,2846"
+4,numpyu,numpy,"0,8333","0,7846","0,2846"
+8,paandas,pandas,"0,8571","0,7604","0,2461"
+9,panadas,pandas,"0,8571","0,7564","0,2421"
+10,numpyv,numpy,"0,8333","0,7534","0,2534"

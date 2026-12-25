@@ -1,0 +1,8 @@
+﻿Mã,Yêu cầu,Người dùng,Module
+CN1,"Thu thập tên gói, metadata và CVE, ghi nguồn vào manifest",Người vận hành,collection
+CN2,"Chuẩn hóa tên, phân tích yêu cầu phụ thuộc và nhập vào cơ sở dữ liệu",Người vận hành,"processing, storage"
+CN3,Dựng đồ thị phụ thuộc và tính đặc trưng,Người vận hành,graph
+CN4,"Chấm điểm theo năm biến thể, kèm lời giải thích",Người vận hành,scoring
+CN5,"Đánh giá bằng P@K, bootstrap và chia fold",Người vận hành,evaluation
+CN6,"Tra cứu gói, điểm số và đồ thị lân cận",Chuyên viên,"api, ui"
+CN7,Ghi kết luận kèm liên kết bằng chứng,Chuyên viên,"analyst, ui"

@@ -1,0 +1,83 @@
+{
+  "info": {
+    "author": "Auth Folks",
+    "author_email": "auth@example.org",
+    "classifiers": [],
+    "description": "Authentication extension for webframe (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "webframe-auth",
+    "package_url": "https://pypi.org/project/webframe-auth/",
+    "project_url": "https://pypi.org/project/webframe-auth/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/webframe-auth",
+      "Source": "https://git.example.org/authfolks/webframe-auth"
+    },
+    "release_url": "https://pypi.org/project/webframe-auth/1.1.0/",
+    "requires_dist": [
+      "webframe>=3.1"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Authentication extension for webframe (DEMO DATA)",
+    "version": "1.1.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1002,
+  "releases": {
+    "1.0.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "webframe_auth-1.0.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2021-07-07T10:00:00.000000Z",
+        "url": "https://files.example.invalid/webframe_auth-1.0.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "1.1.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "webframe_auth-1.1.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2023-07-07T10:00:00.000000Z",
+        "url": "https://files.example.invalid/webframe_auth-1.1.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  },
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "webframe_auth-1.1.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-07-07T10:00:00.000000Z",
+      "url": "https://files.example.invalid/webframe_auth-1.1.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

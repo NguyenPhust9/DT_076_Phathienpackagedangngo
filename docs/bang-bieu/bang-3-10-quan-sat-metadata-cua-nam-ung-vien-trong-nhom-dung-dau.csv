@@ -1,0 +1,6 @@
+﻿Gói,Quan sát từ metadata,Nhận định
+beautifulsoup,Tác giả Leonard Richardson; 3 release từ 2010 đến 2019; mô tả trùng với beautifulsoup4,"Bản cũ của cùng tác giả, trường hợp báo nhầm"
+pyyamlp,"1 release ngày 20/07/2023; mô tả, tác giả và kho mã trùng với PyYAML","Sao chép metadata của PyYAML, ưu tiên xem mã"
+websockets3,Mô tả tự ghi là gói nghiên cứu slopsquatting vô hại,"Tên được đặt gây nhầm có chủ đích, theo lời người đăng"
+attr-s,1 release; hầu hết trường metadata để trống,Metadata không đủ để phân loại
+paandas,3 release trong 4 ngày; metadata để trống,Metadata không đủ để phân loại

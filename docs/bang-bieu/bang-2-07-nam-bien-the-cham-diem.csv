@@ -1,0 +1,6 @@
+﻿Biến thể,Tên,Metadata,Đồ thị,CVE đã xác minh,Mục đích
+A,Có,Không,Không,Không,Mốc so sánh
+A+graph,Có,Không,Có,Không,Tách ảnh hưởng của đồ thị
+B,Có,Có,Không,Không,Tách ảnh hưởng của metadata
+C,Có,Có,Có,Không,Điểm nghi ngờ chính
+D,Có,Có,Có,Có,Thứ tự ưu tiên xử lý

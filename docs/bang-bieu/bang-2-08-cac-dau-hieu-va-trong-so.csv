@@ -1,0 +1,12 @@
+﻿Nhóm,Dấu hiệu,Điều kiện,Trọng số
+Metadata,Release đầu mới xuất hiện,Chưa tới 90 ngày trước mốc dữ liệu,"1,00"
+Metadata,Chỉ có một release,Tổng số release bằng 1,"0,50"
+Metadata,Thông tin tác giả thiếu,"Có dưới 2 trong 4 trường tác giả, email, giấy phép, mô tả","0,75"
+Metadata,Không có liên kết mã nguồn,Không có địa chỉ kho mã nhận biết được,"0,50"
+Metadata,Chép mô tả,Mô tả trùng với gói tham chiếu,"1,50"
+Metadata,Trỏ tới kho mã tham chiếu,Có chung kho mã với gói tham chiếu,"1,50"
+Metadata,Mọi release bị thu hồi,Tất cả release có trạng thái yanked,"0,50"
+Đồ thị,Không có gói phụ thuộc vào,Không project khác trong snapshot cần gói này,"0,50"
+Đồ thị,Phụ thuộc vào gói giống tên,Release mới nhất cần chính gói tham chiếu,"1,50"
+Đồ thị,Ít phụ thuộc trực tiếp,Tối đa 1 phụ thuộc bắt buộc,"0,25"
+Đồ thị,Tới gói thiếu metadata,Từ 50% gói đi tới được thiếu metadata,"0,25"

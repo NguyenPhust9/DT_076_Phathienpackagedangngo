@@ -1,0 +1,71 @@
+{
+  "dataset": "real",
+  "evaluation": {
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "n_folds": 3,
+    "k_values": [
+      5,
+      10,
+      20
+    ],
+    "bootstrap_iterations": 1000,
+    "bootstrap_ci": 0.95,
+    "min_labeled_for_research": 30,
+    "leakage_similarity_warning": 0.95,
+    "synthetic_typos_per_reference": 3,
+    "variants": [
+      "A",
+      "A+graph",
+      "B",
+      "C",
+      "D"
+    ],
+    "update_time_changed_projects": 1
+  },
+  "scoring": {
+    "model_version": "0.1.0",
+    "typo": {
+      "gate": 0.7,
+      "short_name_len": 4
+    },
+    "metadata": {
+      "recent_days": 90,
+      "weights": {
+        "recent_first_release": 1.0,
+        "single_release": 0.5,
+        "low_author_completeness": 0.75,
+        "no_source_url": 0.5,
+        "copies_reference_summary": 1.5,
+        "points_to_reference_repo": 1.5,
+        "all_releases_yanked": 0.5
+      }
+    },
+    "graph": {
+      "max_depth": 3,
+      "max_nodes": 5000,
+      "weights": {
+        "no_dependents_in_snapshot": 0.5,
+        "depends_on_similar_reference": 1.5,
+        "few_direct_dependencies": 0.25,
+        "missing_metadata_reachable": 0.25
+      }
+    },
+    "combined": {
+      "weights": {
+        "typo": 0.6,
+        "metadata": 0.25,
+        "graph": 0.15
+      }
+    },
+    "triage": {
+      "weights": {
+        "suspicion": 0.7,
+        "vulnerability": 0.3
+      }
+    }
+  }
+}

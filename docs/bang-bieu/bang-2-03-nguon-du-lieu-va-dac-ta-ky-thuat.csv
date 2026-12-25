@@ -1,0 +1,7 @@
+﻿Nguồn,Nội dung sử dụng,Địa chỉ
+PyPI API,"Danh sách tên, metadata",https://docs.pypi.org/api/
+PEP 503,Quy tắc chuẩn hóa tên gói,https://peps.python.org/pep-0503/
+PEP 508,Cú pháp yêu cầu phụ thuộc,https://peps.python.org/pep-0508/
+NVD API 2.0,"CVE, CVSS, CPE",https://nvd.nist.gov/developers/vulnerabilities
+NVD Data Feeds,File Modified,https://nvd.nist.gov/vuln/data-feeds
+Top PyPI Packages,100 gói được tải nhiều nhất,https://hugovk.github.io/top-pypi-packages/

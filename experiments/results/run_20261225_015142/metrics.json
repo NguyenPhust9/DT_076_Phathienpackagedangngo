@@ -1,0 +1,182 @@
+{
+  "dataset": "fixture",
+  "evidence_level": "DEMO_ONLY",
+  "run_id": "run_20261225_015142",
+  "timestamp_utc": "2026-12-25T01:53:24Z",
+  "total_projects": 30,
+  "reference_projects": 10,
+  "eligible_candidates": 20,
+  "labeled_ground_truth_count": 16,
+  "labels_excluded_unknown_or_uncertain": 3,
+  "coverage": {
+    "name_coverage": 1.0,
+    "metadata_coverage": 0.65,
+    "graph_coverage": 0.7,
+    "cve_evidence_coverage": 0.0
+  },
+  "update_time_incremental_s": 0.0195,
+  "overall_by_variant": {
+    "A": {
+      "P@5": 0.6,
+      "P@5_ci_95": [
+        0.2,
+        1.0
+      ],
+      "P@5_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@10": 0.7,
+      "P@10_ci_95": [
+        0.4,
+        0.9
+      ],
+      "P@10_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@20": 0.5,
+      "P@20_ci_95": [
+        0.3333,
+        0.6429
+      ],
+      "P@20_ci_note": "95% bootstrap CI (1000 samples)"
+    },
+    "A+graph": {
+      "P@5": 1.0,
+      "P@5_ci_95": [
+        0.8,
+        1.0
+      ],
+      "P@5_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@5_diff_vs_A_ci_95": [
+        0.0,
+        0.6
+      ],
+      "P@10": 0.8,
+      "P@10_ci_95": [
+        0.4,
+        1.0
+      ],
+      "P@10_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@10_diff_vs_A_ci_95": [
+        0.0,
+        0.4
+      ],
+      "P@20": 0.5,
+      "P@20_ci_95": [
+        0.3333,
+        0.6429
+      ],
+      "P@20_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@20_diff_vs_A_ci_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "B": {
+      "P@5": 1.0,
+      "P@5_ci_95": [
+        0.8,
+        1.0
+      ],
+      "P@5_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@5_diff_vs_A_ci_95": [
+        0.0,
+        0.8
+      ],
+      "P@10": 0.8,
+      "P@10_ci_95": [
+        0.4,
+        1.0
+      ],
+      "P@10_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@10_diff_vs_A_ci_95": [
+        0.0,
+        0.4
+      ],
+      "P@20": 0.5,
+      "P@20_ci_95": [
+        0.3333,
+        0.6429
+      ],
+      "P@20_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@20_diff_vs_A_ci_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "C": {
+      "P@5": 1.0,
+      "P@5_ci_95": [
+        0.8,
+        1.0
+      ],
+      "P@5_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@5_diff_vs_A_ci_95": [
+        0.0,
+        0.8
+      ],
+      "P@10": 0.8,
+      "P@10_ci_95": [
+        0.4,
+        1.0
+      ],
+      "P@10_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@10_diff_vs_A_ci_95": [
+        0.0,
+        0.4
+      ],
+      "P@20": 0.5,
+      "P@20_ci_95": [
+        0.3333,
+        0.6429
+      ],
+      "P@20_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@20_diff_vs_A_ci_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "D": {
+      "P@5": 1.0,
+      "P@5_ci_95": [
+        0.8,
+        1.0
+      ],
+      "P@5_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@5_diff_vs_A_ci_95": [
+        0.0,
+        0.8
+      ],
+      "P@10": 0.8,
+      "P@10_ci_95": [
+        0.4,
+        1.0
+      ],
+      "P@10_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@10_diff_vs_A_ci_95": [
+        0.0,
+        0.4
+      ],
+      "P@20": 0.5,
+      "P@20_ci_95": [
+        0.3333,
+        0.6429
+      ],
+      "P@20_ci_note": "95% bootstrap CI (1000 samples)",
+      "P@20_diff_vs_A_ci_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "leakage_warnings_count": 0,
+  "benchmarks": {
+    "wall_time_s": 1.844,
+    "tracemalloc_peak_mb": 0.77,
+    "rss_delta_mb": 2.41
+  },
+  "system_info": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "python_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "cpu_count_logical": 12,
+    "cpu_count_physical": 6,
+    "total_memory_mb": 23898.56
+  }
+}

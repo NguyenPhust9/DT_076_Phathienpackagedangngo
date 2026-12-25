@@ -1,0 +1,51 @@
+{
+  "info": {
+    "author": "Plus Team",
+    "author_email": "plus@example.org",
+    "classifiers": [],
+    "description": "Additional IO formats for dataframes (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "dataframes-plus",
+    "package_url": "https://pypi.org/project/dataframes-plus/",
+    "project_url": "https://pypi.org/project/dataframes-plus/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/dataframes-plus",
+      "Source": "https://git.example.org/plusteam/dataframes-plus"
+    },
+    "release_url": "https://pypi.org/project/dataframes-plus/2.2.0/",
+    "requires_dist": [
+      "dataframes>=1.1"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Additional IO formats for dataframes (DEMO DATA)",
+    "version": "2.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "dataframes_plus-2.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-09-09T10:00:00.000000Z",
+      "url": "https://files.example.invalid/dataframes_plus-2.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

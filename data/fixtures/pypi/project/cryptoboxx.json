@@ -1,0 +1,80 @@
+{
+  "info": {
+    "author": null,
+    "author_email": null,
+    "classifiers": [],
+    "description": "Cryptographic recipes and primitives\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": null,
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "cryptoboxx",
+    "package_url": "https://pypi.org/project/cryptoboxx/",
+    "project_url": "https://pypi.org/project/cryptoboxx/",
+    "project_urls": null,
+    "release_url": "https://pypi.org/project/cryptoboxx/1.0.1/",
+    "requires_dist": [
+      "cryptobox"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Cryptographic recipes and primitives",
+    "version": "1.0.1",
+    "yanked": true,
+    "yanked_reason": "DEMO: yanked"
+  },
+  "last_serial": 1002,
+  "releases": {
+    "1.0.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "cryptoboxx-1.0.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2025-12-28T03:00:00.000000Z",
+        "url": "https://files.example.invalid/cryptoboxx-1.0.0-py3-none-any.whl",
+        "yanked": true,
+        "yanked_reason": "DEMO: yanked"
+      }
+    ],
+    "1.0.1": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "cryptoboxx-1.0.1-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2025-12-29T03:00:00.000000Z",
+        "url": "https://files.example.invalid/cryptoboxx-1.0.1-py3-none-any.whl",
+        "yanked": true,
+        "yanked_reason": "DEMO: yanked"
+      }
+    ]
+  },
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "cryptoboxx-1.0.1-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2025-12-29T03:00:00.000000Z",
+      "url": "https://files.example.invalid/cryptoboxx-1.0.1-py3-none-any.whl",
+      "yanked": true,
+      "yanked_reason": "DEMO: yanked"
+    }
+  ],
+  "vulnerabilities": []
+}

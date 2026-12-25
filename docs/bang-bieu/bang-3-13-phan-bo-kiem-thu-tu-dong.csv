@@ -1,0 +1,11 @@
+﻿Nhóm,Nội dung,Số lượng
+Khung dự án,"Cấu hình, đường dẫn, che khóa bí mật",18
+Thu thập,"HTTP, thử lại, manifest, PyPI, NVD",22
+Xử lý,"Tên, phụ thuộc, ánh xạ CVE",36
+Lưu trữ và đồ thị,"Nhập lại không trùng, chu trình",5
+Chấm điểm,Công thức và giá trị UNKNOWN,5
+Đánh giá,"P@K, bootstrap, chia fold",5
+Data feed và vẽ đồ thị,"Lọc CVE, màu và nhãn của đỉnh",13
+API,Bảy endpoint và mã lỗi,11
+Đầu vào xấu,"Tên sai, dữ liệu hỏng, chèn mã, giới hạn",24
+Tổng,,139

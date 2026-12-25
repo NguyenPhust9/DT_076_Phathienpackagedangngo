@@ -1,0 +1,11 @@
+﻿Thành phần,Bộ minh họa,Bộ thật
+Đỉnh project,38,985
+Trong đó ngoài snapshot,8,606
+Đỉnh release,69,934
+Đỉnh CVE,3,0
+Cạnh HAS_RELEASE,69,934
+Cạnh DEPENDS_ON_REQUIREMENT,68,4.956
+Cạnh AFFECTED_BY,3,0
+Chu trình giữa các project,2,4
+Tổng số đỉnh,110,1.919
+Tổng số cạnh,140,5.890

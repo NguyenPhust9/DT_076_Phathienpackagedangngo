@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "package-risk"
+version = "0.1.0"
+description = "DT076 - Phat hien package dependency dang ngo bang metadata va graph (PyPI + NVD, metadata-only research prototype)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "For academic use" }
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "networkx>=3.2",
+    "packaging>=24.0",
+    "rapidfuzz>=3.6",
+    "pandas>=2.2",
+    "streamlit>=1.35",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+    "plotly>=5.20",
+    "psutil>=5.9",
+    "python-lucide==0.5.10",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+markers = [
+    "network: test requires Internet access (skipped by default; set PACKAGE_RISK_NETWORK_TESTS=1)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S"]
+ignore = ["S101", "S311", "B008", "UP017", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S", "E501"]
+

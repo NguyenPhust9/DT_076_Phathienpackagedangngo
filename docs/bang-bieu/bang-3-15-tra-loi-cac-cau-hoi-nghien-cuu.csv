@@ -1,0 +1,5 @@
+﻿Mã,Kết quả,Cơ sở đánh giá
+RQ1,Thứ hạng thay đổi nhiều: 8 trong 10 gói đứng đầu theo C không thuộc 10 gói đầu theo A; số mức điểm tăng từ 14 lên 106,Đo trực tiếp trên 279 ứng viên thật
+RQ2,"P@5 trên bộ minh họa tăng từ 0,60 lên 1,00; khoảng tin cậy của chênh lệch có cận dưới bằng 0 nên mức tăng không có ý nghĩa thống kê; P@5 theo fold của năm biến thể bằng nhau","Bộ minh họa, 16 nhãn"
+RQ3,"62,72% ứng viên đủ dấu hiệu metadata, 50,90% đủ dấu hiệu đồ thị; dấu hiệu không có gói phụ thuộc vào gần như không phân biệt được các gói trong snapshot này",Đo trực tiếp trên bộ thật
+RQ4,"3,25 giây cho một lần chạy đầy đủ, 0,51 giây khi một project thay đổi, khoảng 21 MB bộ nhớ",Đo trên một máy

@@ -1,0 +1,53 @@
+{
+  "info": {
+    "author": "Alice Demo",
+    "author_email": "alice@example.org",
+    "classifiers": [],
+    "description": "Friendly HTTP client toolkit (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "httpkit",
+    "package_url": "https://pypi.org/project/httpkit/",
+    "project_url": "https://pypi.org/project/httpkit/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/httpkit",
+      "Source": "https://git.example.org/httpkit-team/httpkit"
+    },
+    "release_url": "https://pypi.org/project/httpkit/2.0.0/",
+    "requires_dist": [
+      "certbundle>=2022.1",
+      "charsetdetect<5,>=3",
+      "socksproxy>=1.0; extra == 'socks'"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Friendly HTTP client toolkit (DEMO DATA)",
+    "version": "2.0.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "httpkit-2.0.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-09-15T10:00:00.000000Z",
+      "url": "https://files.example.invalid/httpkit-2.0.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

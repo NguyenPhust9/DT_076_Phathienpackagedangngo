@@ -1,0 +1,102 @@
+{
+  "started_at": "2026-10-13T08:16:06Z",
+  "keywords": [
+    "boto3",
+    "packaging",
+    "typing-extensions",
+    "idna",
+    "urllib3",
+    "certifi",
+    "requests",
+    "charset-normalizer",
+    "cryptography",
+    "setuptools"
+  ],
+  "api_key_used": false,
+  "results": [
+    {
+      "keyword": "boto3",
+      "pages": 1,
+      "records": 1,
+      "total_results": 1,
+      "errors": []
+    },
+    {
+      "keyword": "packaging",
+      "pages": 1,
+      "records": 70,
+      "total_results": 70,
+      "errors": []
+    },
+    {
+      "keyword": "typing-extensions",
+      "pages": 1,
+      "records": 0,
+      "total_results": 0,
+      "errors": []
+    },
+    {
+      "keyword": "idna",
+      "pages": 1,
+      "records": 15,
+      "total_results": 15,
+      "errors": []
+    },
+    {
+      "keyword": "urllib3",
+      "pages": 1,
+      "records": 24,
+      "total_results": 24,
+      "errors": []
+    },
+    {
+      "keyword": "certifi",
+      "pages": 2,
+      "records": 400,
+      "total_results": 4844,
+      "errors": []
+    },
+    {
+      "keyword": "requests",
+      "pages": 2,
+      "records": 400,
+      "total_results": 11110,
+      "errors": []
+    },
+    {
+      "keyword": "charset-normalizer",
+      "pages": 1,
+      "records": 0,
+      "total_results": 0,
+      "errors": []
+    },
+    {
+      "keyword": "cryptography",
+      "pages": 1,
+      "records": 168,
+      "total_results": 168,
+      "errors": []
+    },
+    {
+      "keyword": "setuptools",
+      "pages": 1,
+      "records": 5,
+      "total_results": 5,
+      "errors": []
+    }
+  ],
+  "http_stats": {
+    "requests": 12,
+    "retries": 0,
+    "failures": 0,
+    "not_found": 0,
+    "rate_limited": 0
+  },
+  "unique_cves": 1080,
+  "dedupe_decisions": 3,
+  "parse_errors": [],
+  "candidate_mappings": 40,
+  "projects_with_repo_url": 288,
+  "wall_time_s": 83.01,
+  "finished_at": "2026-10-13T08:17:29Z"
+}

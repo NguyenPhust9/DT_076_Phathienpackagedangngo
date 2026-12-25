@@ -1,0 +1,52 @@
+{
+  "info": {
+    "author": "Webframe Org",
+    "author_email": "team@webframe.example.org",
+    "classifiers": [],
+    "description": "Lightweight web framework (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "BSD-3-Clause",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "webframe",
+    "package_url": "https://pypi.org/project/webframe/",
+    "project_url": "https://pypi.org/project/webframe/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/webframe",
+      "Source": "https://git.example.org/webframe/webframe"
+    },
+    "release_url": "https://pypi.org/project/webframe/3.0.0/",
+    "requires_dist": [
+      "httpkit>=1.8",
+      "jsonfast>=0.9"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Lightweight web framework (DEMO DATA)",
+    "version": "3.0.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "webframe-3.0.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2020-02-02T10:00:00.000000Z",
+      "url": "https://files.example.invalid/webframe-3.0.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

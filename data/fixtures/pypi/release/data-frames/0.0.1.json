@@ -1,0 +1,46 @@
+{
+  "info": {
+    "author": null,
+    "author_email": null,
+    "classifiers": [],
+    "description": "Tabular data structures (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": null,
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "Data_Frames",
+    "package_url": "https://pypi.org/project/Data_Frames/",
+    "project_url": "https://pypi.org/project/Data_Frames/",
+    "project_urls": null,
+    "release_url": "https://pypi.org/project/Data_Frames/0.0.1/",
+    "requires_dist": [],
+    "requires_python": ">=3.8",
+    "summary": "Tabular data structures (DEMO DATA)",
+    "version": "0.0.1",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "Data_Frames-0.0.1-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2025-09-01T03:00:00.000000Z",
+      "url": "https://files.example.invalid/Data_Frames-0.0.1-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

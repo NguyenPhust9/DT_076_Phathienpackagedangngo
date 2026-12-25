@@ -1,0 +1,8 @@
+﻿Chỉ số,Cách đo,Câu hỏi
+Độ trùng nhóm đầu,Số gói chung giữa K gói đầu của hai biến thể,RQ1
+Số mức điểm,Số giá trị điểm khác nhau trên 279 ứng viên,RQ1
+"P@5, P@10, P@20","Số nhãn dương chia cho số gói có nhãn đã xét, tối đa K",RQ2
+Khoảng tin cậy 95%,Bootstrap 1.000 lần theo nhóm gói tham chiếu,RQ2
+Độ bao phủ,Tỉ lệ ứng viên có đủ mọi dấu hiệu của một nhóm,RQ3
+"Thời gian, bộ nhớ","Thời gian thực, tracemalloc và mức tăng RSS",RQ4
+Cập nhật một gói,Thời gian tính lại khi một project thay đổi,RQ4

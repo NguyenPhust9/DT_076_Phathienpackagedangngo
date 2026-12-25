@@ -1,0 +1,33 @@
+{
+  "cves_cvss_null": 2,
+  "cvss_null_reasons": {
+    "no metrics in NVD record": 2
+  },
+  "data_cutoff": "2026-01-01T00:00:00+00:00",
+  "dataset": "fixture",
+  "evidence_level": "DEMO_ONLY",
+  "generated_at": "2026-12-25T02:00:46Z",
+  "import_issues_by_kind": {
+    "fetch_404": 1,
+    "mapping_skipped": 1,
+    "no_release_before_cutoff": 1,
+    "nvd_dedupe": 1,
+    "requirement_parse_error": 1
+  },
+  "note": "Missing values are UNKNOWN; they are never imputed as safe or malicious.",
+  "project_field_missing_fraction": {
+    "author": 0.2333,
+    "author_email": 0.3,
+    "home_page": 0.9333,
+    "license": 0.2333,
+    "project_urls": 0.3,
+    "summary": 0.0667
+  },
+  "projects": 30,
+  "release_deps_metadata_status": {
+    "absent": 3,
+    "present": 66
+  },
+  "releases_version_not_pep440": 1,
+  "releases_yanked_unknown": 0
+}

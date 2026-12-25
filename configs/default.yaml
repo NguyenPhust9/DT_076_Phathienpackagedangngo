@@ -1,0 +1,82 @@
+# DT076 default configuration. Paths are relative to the project root.
+# Weights/thresholds here are CONFIGURABLE DEFAULTS, not claimed optimal (see docs/research_protocol.md).
+
+datasets:
+  fixture:
+    description: "DEMO DATA - fictional offline fixture (not research evidence)"
+    evidence_level: DEMO_ONLY
+    raw_dir: data/fixtures
+    processed_dir: data/processed/fixture
+    manifest: data/fixtures/manifest.jsonl
+    references: data/fixtures/references.txt
+    sample_list: data/fixtures/sample_list.txt
+    labels: data/fixtures/labels.csv
+    cve_mappings: data/fixtures/cve_mappings.csv
+    data_cutoff: "2026-01-01T00:00:00Z"
+  real:
+    description: "Real PyPI + NVD public metadata snapshot collected by scripts/collect_*.py"
+    evidence_level: RESEARCH
+    raw_dir: data/raw/real
+    processed_dir: data/processed/real
+    manifest: data/manifest.jsonl
+    references: data/labels/real/references.txt
+    sample_list: data/labels/real/sample_list.txt
+    labels: data/labels/real/labels.csv
+    cve_mappings: data/labels/real/cve_mappings.csv
+    data_cutoff: "2026-10-11T00:00:00Z"
+
+network:
+  user_agent: "DT076-package-risk-research/0.1 (academic, metadata-only; no package downloads)"
+  timeout_s: 30
+  max_retries: 4
+  backoff_base_s: 1.5
+  pypi_min_interval_s: 0.25
+  nvd_min_interval_s: 6.5          # public NVD limit is 5 requests / 30 s without API key
+  nvd_min_interval_with_key_s: 0.7
+  pypi_base_url: "https://pypi.org"
+  nvd_base_url: "https://services.nvd.nist.gov/rest/json/cves/2.0"
+  top_pypi_url: "https://hugovk.github.io/top-pypi-packages/top-pypi-packages.min.json"
+
+collection:
+  max_versions_per_project: 3
+  reference_top_n: 100
+  candidate_min_similarity: 0.80   # used ONLY to generate the candidate pool (D-004)
+  candidate_min_len: 4
+  max_candidates: 300
+  candidate_seed: 42
+  nvd_max_reference_projects: 25
+  nvd_results_per_page: 200
+
+scoring:
+  model_version: "0.1.0"
+  typo:
+    gate: 0.70                     # below this similarity the project is not a name-similarity candidate
+    short_name_len: 4
+  metadata:
+    recent_days: 90
+    weights:
+      recent_first_release: 1.0
+      single_release: 0.5
+      low_author_completeness: 0.75
+      no_source_url: 0.5
+      copies_reference_summary: 1.5
+      points_to_reference_repo: 1.5
+      all_releases_yanked: 0.5
+  graph:
+    max_depth: 3
+    max_nodes: 5000
+    weights:
+      no_dependents_in_snapshot: 0.5
+      depends_on_similar_reference: 1.5
+      few_direct_dependencies: 0.25
+      missing_metadata_reachable: 0.25
+  combined:
+    weights:
+      typo: 0.60
+      metadata: 0.25
+      graph: 0.15
+  triage:
+    weights:
+      suspicion: 0.70
+      vulnerability: 0.30
+

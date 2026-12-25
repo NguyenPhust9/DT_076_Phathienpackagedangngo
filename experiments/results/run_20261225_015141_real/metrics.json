@@ -1,0 +1,59 @@
+{
+  "dataset": "real",
+  "evidence_level": "RESEARCH",
+  "run_id": "run_20261225_015141_real",
+  "timestamp_utc": "2026-12-25T01:53:29Z",
+  "total_projects": 379,
+  "reference_projects": 100,
+  "eligible_candidates": 279,
+  "labeled_ground_truth_count": 0,
+  "labels_excluded_unknown_or_uncertain": 0,
+  "coverage": {
+    "name_coverage": 1.0,
+    "metadata_coverage": 0.6272,
+    "graph_coverage": 0.509,
+    "cve_evidence_coverage": 0.0
+  },
+  "update_time_incremental_s": 0.5097,
+  "overall_by_variant": {
+    "A": {
+      "P@5": "NO_GROUND_TRUTH",
+      "P@10": "NO_GROUND_TRUTH",
+      "P@20": "NO_GROUND_TRUTH"
+    },
+    "A+graph": {
+      "P@5": "NO_GROUND_TRUTH",
+      "P@10": "NO_GROUND_TRUTH",
+      "P@20": "NO_GROUND_TRUTH"
+    },
+    "B": {
+      "P@5": "NO_GROUND_TRUTH",
+      "P@10": "NO_GROUND_TRUTH",
+      "P@20": "NO_GROUND_TRUTH"
+    },
+    "C": {
+      "P@5": "NO_GROUND_TRUTH",
+      "P@10": "NO_GROUND_TRUTH",
+      "P@20": "NO_GROUND_TRUTH"
+    },
+    "D": {
+      "P@5": "NO_GROUND_TRUTH",
+      "P@10": "NO_GROUND_TRUTH",
+      "P@20": "NO_GROUND_TRUTH"
+    }
+  },
+  "leakage_warnings_count": 0,
+  "benchmarks": {
+    "wall_time_s": 3.253,
+    "tracemalloc_peak_mb": 20.63,
+    "rss_delta_mb": 21.44
+  },
+  "system_info": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+    "python_version": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+    "cpu_count_logical": 12,
+    "cpu_count_physical": 6,
+    "total_memory_mb": 23898.56
+  }
+}

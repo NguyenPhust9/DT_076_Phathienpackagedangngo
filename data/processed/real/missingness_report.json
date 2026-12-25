@@ -1,0 +1,33 @@
+{
+  "cves_cvss_null": 2,
+  "cvss_null_reasons": {
+    "no metrics in NVD record": 2
+  },
+  "data_cutoff": "2026-10-11T00:00:00+00:00",
+  "dataset": "real",
+  "evidence_level": "RESEARCH",
+  "generated_at": "2026-10-13T08:33:53Z",
+  "import_issues_by_kind": {
+    "fetch_404": 11,
+    "no_release_before_cutoff": 10,
+    "nvd_dedupe": 3,
+    "release_without_files": 100
+  },
+  "note": "Missing values are UNKNOWN; they are never imputed as safe or malicious.",
+  "project_field_missing_fraction": {
+    "author": 0.4169,
+    "author_email": 0.1979,
+    "home_page": 0.5567,
+    "license": 0.2586,
+    "project_urls": 0.1847,
+    "summary": 0.0422
+  },
+  "projects": 379,
+  "release_deps_metadata_status": {
+    "absent": 371,
+    "not_collected": 16611,
+    "present": 563
+  },
+  "releases_version_not_pep440": 62,
+  "releases_yanked_unknown": 0
+}

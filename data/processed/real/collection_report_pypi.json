@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-10-13T08:08:45Z",
+  "dataset": "real",
+  "simple_index_size": 912555,
+  "candidate_pool": 494,
+  "candidates_sampled": 300,
+  "references": 100,
+  "requested": 400,
+  "fetched": 389,
+  "cached": 0,
+  "not_found": [
+    "beautifulsoup442",
+    "click8",
+    "cryptograph",
+    "cryptographic",
+    "frequests",
+    "pands",
+    "paundas",
+    "pygmenus",
+    "s3transfer42",
+    "scipyy",
+    "wheel2"
+  ],
+  "errors": [],
+  "releases_fetched": 931,
+  "http_stats": {
+    "requests": 1332,
+    "retries": 0,
+    "failures": 0,
+    "not_found": 11,
+    "rate_limited": 0
+  },
+  "wall_time_s": 407.21,
+  "finished_at": "2026-10-13T08:15:32Z"
+}

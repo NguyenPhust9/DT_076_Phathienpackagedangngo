@@ -1,0 +1,20 @@
+candidate,reference,label,status,evidence_url,reviewer,reviewed_at,source,notes
+htpkit,httpkit,positive,confirmed,https://example.invalid/demo-evidence/htpkit,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: copies reference summary and repo URL
+httpklt,httpkit,positive,confirmed,https://example.invalid/demo-evidence/httpklt,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: homoglyph l/i
+pyhttpkit,httpkit,unknown,uncertain,https://example.invalid/demo-evidence/pyhttpkit,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: no evidence either way
+httpkit-async,httpkit,negative,confirmed,https://example.invalid/demo-evidence/httpkit-async,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: legitimate plugin
+nunlib,numlib,positive,confirmed,https://example.invalid/demo-evidence/nunlib,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+numlib-extensions,numlib,negative,confirmed,https://example.invalid/demo-evidence/numlib-extensions,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: legitimate extension
+webfrarne,webframe,positive,confirmed,https://example.invalid/demo-evidence/webfrarne,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: rn/m homoglyph
+webframe-auth,webframe,negative,confirmed,https://example.invalid/demo-evidence/webframe-auth,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+dataframes-plus,dataframes,negative,confirmed,https://example.invalid/demo-evidence/dataframes-plus,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+data-frames,dataframes,positive,uncertain,https://example.invalid/demo-evidence/data-frames,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: disputed by second reviewer
+cryptobx,cryptobox,negative,uncertain,https://example.invalid/demo-evidence/cryptobx,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: unrelated game project
+cryptoboxx,cryptobox,positive,confirmed,https://example.invalid/demo-evidence/cryptoboxx,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: all releases yanked
+yaml-parse,yamlparse,positive,confirmed,https://example.invalid/demo-evidence/yaml-parse,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+yamlparser,yamlparse,negative,confirmed,https://example.invalid/demo-evidence/yamlparser,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: independent long-lived project
+testrunnner,testrunner,positive,confirmed,https://example.invalid/demo-evidence/testrunnner,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+testrunner-cov,testrunner,negative,confirmed,https://example.invalid/demo-evidence/testrunner-cov,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+cliutil,cliutils,negative,confirmed,https://example.invalid/demo-evidence/cliutil,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO
+jsonfsat,jsonfast,positive,confirmed,https://example.invalid/demo-evidence/jsonfsat,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,"DEMO: transposition, no metadata"
+imageproc2,imageproc,negative,confirmed,https://example.invalid/demo-evidence/imageproc2,demo-reviewer,2025-12-31T00:00:00Z,DEMO_FIXTURE,DEMO: maintained fork

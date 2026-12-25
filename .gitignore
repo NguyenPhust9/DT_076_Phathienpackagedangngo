@@ -1,0 +1,34 @@
+# Môi trường
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Bí mật
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Tệp tạm
+.test-tmp/
+tmp/
+outputs/
+data/interim/*
+!data/interim/.gitkeep
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Hệ điều hành / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

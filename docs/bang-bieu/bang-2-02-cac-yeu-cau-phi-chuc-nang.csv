@@ -1,0 +1,7 @@
+﻿Yêu cầu,Cách đáp ứng
+An toàn,"Chỉ đọc metadata, không tải và không chạy mã của gói"
+Truy vết,"Mỗi file dữ liệu thô có địa chỉ nguồn, thời điểm tải và mã SHA-256"
+Chạy lại được,"Cùng một bộ dữ liệu thô, chạy lại nhiều lần không tạo bản ghi trùng"
+Ngoại tuyến,Chỉ bước thu thập cần mạng; các bước sau dùng dữ liệu đã lưu
+Minh bạch,Dữ liệu thiếu được ghi là UNKNOWN và lưu cùng kết quả chấm điểm
+Bảo vệ khóa API,Đọc từ biến môi trường và che khi ghi log

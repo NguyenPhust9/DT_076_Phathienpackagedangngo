@@ -1,0 +1,52 @@
+{
+  "info": {
+    "author": "Bob Async",
+    "author_email": "bob@example.org",
+    "classifiers": [],
+    "description": "Async transport for httpkit (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "httpkit-async",
+    "package_url": "https://pypi.org/project/httpkit-async/",
+    "project_url": "https://pypi.org/project/httpkit-async/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/httpkit-async",
+      "Source": "https://git.example.org/bob/httpkit-async"
+    },
+    "release_url": "https://pypi.org/project/httpkit-async/1.1.0/",
+    "requires_dist": [
+      "httpkit>=2.0",
+      "asyncloop>=0.6"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Async transport for httpkit (DEMO DATA)",
+    "version": "1.1.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "httpkit_async-1.1.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-10-10T10:00:00.000000Z",
+      "url": "https://files.example.invalid/httpkit_async-1.1.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

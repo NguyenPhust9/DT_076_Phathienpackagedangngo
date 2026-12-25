@@ -1,0 +1,8 @@
+﻿Đối tượng,Số lượng,Ghi chú
+Project,379,"100 tham chiếu, 279 ứng viên"
+Release,17.545,934 release có thu thập metadata phụ thuộc
+Release có khai báo phụ thuộc,563,Trong 934 release đã thu thập
+Yêu cầu phụ thuộc,4.956,2.659 tùy chọn; 2.796 có điều kiện môi trường
+CVE,1.141,Từ API và data feed của NVD
+Ánh xạ CVE chưa xác minh,29,Không đưa vào tính điểm
+Ánh xạ CVE đã xác minh,0,Không gói nào có điểm phơi nhiễm

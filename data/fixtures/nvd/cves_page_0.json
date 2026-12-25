@@ -1,0 +1,161 @@
+{
+  "format": "NVD_CVE",
+  "resultsPerPage": 5,
+  "startIndex": 0,
+  "timestamp": "2026-10-11T00:00:00.000",
+  "totalResults": 5,
+  "version": "2.0",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): httpkit before 2.0.0 mishandles redirects."
+          }
+        ],
+        "id": "CVE-2099-0001",
+        "lastModified": "2023-02-01T10:00:00.000",
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 7.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "version": "3.1"
+              },
+              "source": "nvd@nist.gov",
+              "type": "Primary"
+            }
+          ]
+        },
+        "published": "2023-01-10T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://git.example.org/httpkit-team/httpkit/security/advisories/1"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Analyzed",
+        "weaknesses": []
+      }
+    },
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): numlib 1.0 and 1.1 have an integer overflow."
+          }
+        ],
+        "id": "CVE-2099-0002",
+        "lastModified": "2021-06-02T10:00:00.000",
+        "metrics": {},
+        "published": "2021-06-01T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://git.example.org/numlib/numlib/issues/42"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Awaiting Analysis",
+        "weaknesses": []
+      }
+    },
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): cryptobox before 4.1.0 uses weak defaults."
+          }
+        ],
+        "id": "CVE-2099-0003",
+        "lastModified": "2023-03-01T10:00:00.000",
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 5.3,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "version": "3.1"
+              },
+              "source": "nvd@nist.gov",
+              "type": "Primary"
+            }
+          ]
+        },
+        "published": "2021-07-01T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://git.example.org/cryptobox/cryptobox/pull/7"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Analyzed",
+        "weaknesses": []
+      }
+    },
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): A product named yamlparse-server (unrelated to PyPI) allows XSS."
+          }
+        ],
+        "id": "CVE-2099-0004",
+        "lastModified": "2022-01-05T10:00:00.000",
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 6.1,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "version": "3.1"
+              },
+              "source": "nvd@nist.gov",
+              "type": "Primary"
+            }
+          ]
+        },
+        "published": "2022-01-01T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://vendor.example.com/advisory"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Analyzed",
+        "weaknesses": []
+      }
+    },
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): ** REJECT ** duplicate."
+          }
+        ],
+        "id": "CVE-2099-0005",
+        "lastModified": "2022-02-02T10:00:00.000",
+        "metrics": {},
+        "published": "2022-02-01T10:00:00.000",
+        "references": [],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Rejected",
+        "weaknesses": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+* text=auto
+# Giữ nguyên từng byte để mã băm SHA-256 trong manifest luôn khớp
+data/** -text
+experiments/results/** -text
+*.png binary
+*.db binary

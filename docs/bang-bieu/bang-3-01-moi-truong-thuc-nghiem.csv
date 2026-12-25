@@ -1,0 +1,7 @@
+﻿Thành phần,Thông tin
+Hệ điều hành,Windows 11
+"Bộ xử lý, bộ nhớ","6 nhân, 12 luồng; khoảng 24 GB RAM"
+Python,3.13.5
+Đồ thị và so tên,"networkx 3.7, RapidFuzz 3.14.6, packaging 26.3"
+API và giao diện,"FastAPI 0.143.0, Streamlit 1.65.0, Plotly 7.1.0"
+Kiểm thử,"pytest 9.1.1, ruff 0.17.0"

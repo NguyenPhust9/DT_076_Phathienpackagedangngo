@@ -1,0 +1,10 @@
+﻿Module,File chính,Vai trò
+collection,"http, pypi, nvd, nvd_feed, references, manifest","Tải dữ liệu, thử lại khi lỗi tạm thời, chọn ứng viên và ghi manifest"
+processing,"names, dependencies, cve_mapping, importer","Chuẩn hóa tên, phân tích yêu cầu phụ thuộc, kiểm tra ánh xạ CVE và nhập dữ liệu"
+storage,storage,Tạo bảng và truy vấn SQLite
+graph,"builder, features, export","Dựng đồ thị, tính đặc trưng và xuất JSON"
+scoring,"baseline, metadata, graph_score, combined","Tính điểm từng thành phần, năm biến thể và lời giải thích"
+evaluation,"metrics, split, runner","Tính P@K, bootstrap, chia fold và ghi kết quả"
+analyst,reviews,Kiểm tra và lưu kết luận của chuyên viên
+api,main,Bảy endpoint FastAPI
+ui,"app, graph_view",Năm trang Streamlit và phần vẽ đồ thị

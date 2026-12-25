@@ -1,0 +1,51 @@
+{
+  "info": {
+    "author": "Fork Org",
+    "author_email": "fork@example.org",
+    "classifiers": [],
+    "description": "Maintained fork of imageproc (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "imageproc2",
+    "package_url": "https://pypi.org/project/imageproc2/",
+    "project_url": "https://pypi.org/project/imageproc2/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/imageproc2",
+      "Source": "https://git.example.org/forkorg/imageproc2"
+    },
+    "release_url": "https://pypi.org/project/imageproc2/1.2.0/",
+    "requires_dist": [
+      "numlib>=1.2"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Maintained fork of imageproc (DEMO DATA)",
+    "version": "1.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "imageproc2-1.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-11-11T10:00:00.000000Z",
+      "url": "https://files.example.invalid/imageproc2-1.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

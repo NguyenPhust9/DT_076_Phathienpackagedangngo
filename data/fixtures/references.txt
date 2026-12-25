@@ -1,0 +1,11 @@
+# DEMO DATA - fictional reference list (predeclared before evaluation)
+httpkit
+numlib
+webframe
+dataframes
+cryptobox
+yamlparse
+testrunner
+cliutils
+jsonfast
+imageproc

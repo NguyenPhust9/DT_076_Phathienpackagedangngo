@@ -1,0 +1,7 @@
+﻿Kiểu,Cách nhận biết,Ví dụ
+"Chèn, bỏ, thay ký tự",Khoảng cách Levenshtein bằng 1,"numpyr, httpkt"
+Đổi chỗ hai ký tự,"Khoảng cách OSA bằng 1, Levenshtein bằng 2",jsonfsat và jsonfast
+Khác dấu phân cách,Bỏ dấu gạch ngang thì hai tên trùng nhau,attr-s và attrs
+Ký tự gần giống hình,"Quy đổi các cặp như rn và m, 1 và l",webfrarne và webframe
+"Thêm tiền tố, hậu tố",Tên gốc là một phần của tên mới,websockets3
+Sửa nhiều chỗ,"Khoảng cách từ 2, không thuộc kiểu nào ở trên",(các trường hợp còn lại)

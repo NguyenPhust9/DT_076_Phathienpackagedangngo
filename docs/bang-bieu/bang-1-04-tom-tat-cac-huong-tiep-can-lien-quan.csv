@@ -1,0 +1,5 @@
+﻿Hướng,Công trình,Nội dung chính,Liên hệ với đề tài
+Khảo sát và phân loại tấn công,[1],"Thu thập các vụ tấn công, phân loại điểm bị tấn công và nêu hướng nghiên cứu",Xác định typosquatting là mối đe dọa cần xử lý
+So sánh tên gói,"[2], [4]",Tìm gói có tên gần giống gói phổ biến trên PyPI và npm,Cơ sở của biến thể A
+Phân tích nội dung gói,"[5], [6]","Phân tích mã nguồn, metadata và hành vi khi chạy",Tín hiệu mạnh hơn nhưng phải tải hoặc chạy gói
+Đối chiếu mã nguồn và bản phát hành,[7],Kiểm tra gói phát hành có khớp với kho mã nguồn hay không,Gợi ý dùng liên kết kho mã làm dấu hiệu

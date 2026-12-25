@@ -1,0 +1,4 @@
+﻿Ý trong bài báo [8],Cách áp dụng trong DT076
+"Đo rủi ro từ dữ liệu công khai, không can thiệp vào đối tượng","Chỉ đọc metadata của PyPI và NVD, không tải hoặc chạy gói"
+Dùng nhiều thước đo thay vì một con số,"Tách điểm tên, metadata, đồ thị và phơi nhiễm CVE"
+Mật độ CVE không phản ánh khả năng bị khai thác,Không dùng số lượng CVE làm dấu hiệu gói đáng ngờ

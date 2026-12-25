@@ -1,0 +1,6 @@
+﻿Bước,Điều kiện,Số lượng
+1,Tên gói trong snapshot,912.555
+2,"Dài từ bốn ký tự, độ giống từ 0,80 với một gói tham chiếu",494
+3,Lấy mẫu ngẫu nhiên với seed 42,300
+4,PyPI trả về metadata,289
+5,Có dữ liệu trước mốc 11/10/2026,279

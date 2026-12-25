@@ -1,0 +1,51 @@
+{
+  "info": {
+    "author": "Ext Team",
+    "author_email": "ext@example.org",
+    "classifiers": [],
+    "description": "Extra routines for numlib (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "BSD-3-Clause",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "numlib-extensions",
+    "package_url": "https://pypi.org/project/numlib-extensions/",
+    "project_url": "https://pypi.org/project/numlib-extensions/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/numlib-extensions",
+      "Source": "https://git.example.org/numlib-ext/numlib-extensions"
+    },
+    "release_url": "https://pypi.org/project/numlib-extensions/0.6.0/",
+    "requires_dist": [
+      "numlib>=1.1"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Extra routines for numlib (DEMO DATA)",
+    "version": "0.6.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "numlib_extensions-0.6.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2022-02-02T10:00:00.000000Z",
+      "url": "https://files.example.invalid/numlib_extensions-0.6.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

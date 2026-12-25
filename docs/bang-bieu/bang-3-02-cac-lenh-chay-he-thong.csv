@@ -1,0 +1,9 @@
+﻿Bước,Lệnh,Công việc
+1,python scripts/collect_pypi.py --dataset real,Tải metadata PyPI (cần mạng)
+2,python scripts/collect_nvd.py --dataset real --max-projects 10,Tải CVE từ NVD (cần mạng)
+3,python scripts/prepare.py --offline --dataset real,Tạo cơ sở dữ liệu SQLite
+4,python scripts/build_graph.py --offline --dataset real,Dựng đồ thị và thống kê
+5,python scripts/run_experiments.py --dataset real --allow-unlabeled,Chấm điểm và ghi kết quả
+6,python app.py,Mở giao diện web
+7,uvicorn package_risk.api.main:app --port 8000,Mở API
+8,pytest -q,Chạy kiểm thử tự động

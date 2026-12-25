@@ -1,0 +1,48 @@
+{
+  "build_time_s": 0.189,
+  "cycle_examples": [
+    [
+      "project:attrs",
+      "project:idna",
+      "project:importlib-metadata",
+      "project:pluggy",
+      "project:pytest",
+      "project:requests",
+      "project:setuptools",
+      "project:wheel",
+      "project:zipp"
+    ],
+    [
+      "project:beautifulsoup4",
+      "project:lxml"
+    ],
+    [
+      "project:markdown-it-py",
+      "project:markdown-it-pyrs"
+    ],
+    [
+      "project:fsspec",
+      "project:pandas",
+      "project:s3fs"
+    ]
+  ],
+  "data_cutoff": "2026-10-11T00:00:00+00:00",
+  "dataset": "real",
+  "demo": false,
+  "edge_types": {
+    "DEPENDS_ON_REQUIREMENT": 4956,
+    "HAS_RELEASE": 934
+  },
+  "edges": 5890,
+  "evidence_level": "RESEARCH",
+  "generated_at": "2026-10-13T09:31:33Z",
+  "node_types": {
+    "project": 985,
+    "release": 934
+  },
+  "nodes": 1919,
+  "project_dependency_cycles": 4,
+  "releases_without_collected_deps": 16611,
+  "requirement_resolution": "UNRESOLVED_RANGE",
+  "stub_projects_not_in_snapshot": 606
+}

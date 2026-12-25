@@ -1,0 +1,5 @@
+﻿Lỗi,Ảnh hưởng,Cách sửa
+"Bootstrap lấy K gói đầu theo thứ tự nhóm ngẫu nhiên, không theo điểm",Khoảng tin cậy sai và gần như giống nhau giữa các biến thể,Sắp lại mẫu theo thứ hạng trước khi tính P@K
+Bộ lọc data feed tự ghi 29 ánh xạ là đã xác minh,"Gói bị gán nhầm CVE, ví dụ CVE của jmespath bản Ruby","Luôn lưu ở trạng thái chưa xác minh, chờ chuyên viên"
+API trả mã 500 khi tên gói sai cú pháp,Lỗi của người dùng bị báo thành lỗi máy chủ,Bắt ngoại lệ và trả mã 400
+Một số kiểm thử cần cơ sở dữ liệu có sẵn,7 kiểm thử lỗi trên bản sao mới của mã nguồn,Kiểm thử tự tạo dữ liệu tạm

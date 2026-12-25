@@ -1,0 +1,267 @@
+{
+  "source": "https://nvd.nist.gov/vuln/data-feeds",
+  "file": "data\\raw\\nvd\\nvdcve-2.0-modified.json",
+  "file_size_bytes": 89405083,
+  "sha256": "58D28CCEFC71DCF1D917828C9E4F53B4CDA149003901262FD42012D69639263E",
+  "sha256_match": true,
+  "provenance": "User-provided manual download (CVE-Modified feed, JSON 2.0)",
+  "download_date": "2026-10-13",
+  "total_cves": 13365,
+  "published_min": "1997-08-13T04:00:00.000",
+  "published_max": "2026-10-13T11:17:15.067",
+  "modified_min": "2026-10-05T04:17:08.100",
+  "modified_max": "2026-10-13T11:59:53.180",
+  "count_with_cvss": 13054,
+  "count_with_cpe": 5200,
+  "confident_matches_count": 63,
+  "uncertain_matches_count": 804,
+  "sample_confident_matches": [
+    {
+      "cve_id": "CVE-2013-0340",
+      "confidence": "high",
+      "evidence_type": "cpe",
+      "matches": [
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        }
+      ],
+      "cvss_score": 6.8,
+      "published": "2014-01-21T18:55:09.117",
+      "description_preview": "expat before version 2.4.0 does not properly handle entities expansion unless an application developer uses the XML_SetEntityDeclHandler function, which allows "
+    },
+    {
+      "cve_id": "CVE-2016-0718",
+      "confidence": "high",
+      "evidence_type": "cpe",
+      "matches": [
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        }
+      ],
+      "cvss_score": 9.8,
+      "published": "2016-05-26T16:59:00.133",
+      "description_preview": "Expat allows context-dependent attackers to cause a denial of service (crash) or possibly execute arbitrary code via a malformed input document, which triggers "
+    },
+    {
+      "cve_id": "CVE-2016-4472",
+      "confidence": "high",
+      "evidence_type": "cpe",
+      "matches": [
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        }
+      ],
+      "cvss_score": 8.1,
+      "published": "2016-06-30T17:59:04.000",
+      "description_preview": "The overflow protection in Expat is removed by compilers with certain optimization settings, which allows remote attackers to cause a denial of service (crash) "
+    },
+    {
+      "cve_id": "CVE-2017-9233",
+      "confidence": "high",
+      "evidence_type": "cpe",
+      "matches": [
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        }
+      ],
+      "cvss_score": 7.5,
+      "published": "2017-07-25T20:29:00.220",
+      "description_preview": "XML External Entity vulnerability in libexpat 2.2.0 and earlier (Expat XML Parser Library) allows attackers to put the parser in an infinite loop using a malfor"
+    },
+    {
+      "cve_id": "CVE-2017-1000158",
+      "confidence": "high",
+      "evidence_type": "cpe",
+      "matches": [
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        },
+        {
+          "rule": "cpe_vendor_python",
+          "product": "python",
+          "criteria": "cpe:2.3:a:python:python:*:*:*:*:*:*:*:*"
+        }
+      ],
+      "cvss_score": 9.8,
+      "published": "2017-11-17T05:29:00.280",
+      "description_preview": "CPython (aka Python) up to 2.7.13 is vulnerable to an integer overflow in the PyString_DecodeEscape function in stringobject.c, resulting in heap-based buffer o"
+    }
+  ],
+  "sample_uncertain_matches": [
+    {
+      "cve_id": "CVE-2011-3389",
+      "confidence": "uncertain",
+      "evidence_type": "bare_word_ambiguous",
+      "matches": [
+        {
+          "rule": "bare_word_no_context",
+          "packages": [
+            "websocket"
+          ]
+        }
+      ],
+      "cvss_score": 4.3,
+      "published": "2011-09-06T19:55:03.197",
+      "description_preview": "The SSL protocol, as used in certain configurations in Microsoft Windows and Microsoft Internet Explorer, Mozilla Firefox, Google Chrome, Opera, and other produ",
+      "caveat": "Mentions package name word without Python context. Likely non-Python or general English homonym."
+    },
+    {
+      "cve_id": "CVE-2012-5885",
+      "confidence": "uncertain",
+      "evidence_type": "bare_word_ambiguous",
+      "matches": [
+        {
+          "rule": "bare_word_no_context",
+          "packages": [
+            "requests"
+          ]
+        }
+      ],
+      "cvss_score": 5.0,
+      "published": "2012-11-17T19:55:02.673",
+      "description_preview": "The replay-countermeasure functionality in the HTTP Digest Access Authentication implementation in Apache Tomcat 5.5.x before 5.5.36, 6.x before 6.0.36, and 7.x",
+      "caveat": "Mentions package name word without Python context. Likely non-Python or general English homonym."
+    },
+    {
+      "cve_id": "CVE-2012-5887",
+      "confidence": "uncertain",
+      "evidence_type": "bare_word_ambiguous",
+      "matches": [
+        {
+          "rule": "bare_word_no_context",
+          "packages": [
+            "requests"
+          ]
+        }
+      ],
+      "cvss_score": 5.0,
+      "published": "2012-11-17T19:55:02.813",
+      "description_preview": "The HTTP Digest Access Authentication implementation in Apache Tomcat 5.5.x before 5.5.36, 6.x before 6.0.36, and 7.x before 7.0.30 does not properly check for ",
+      "caveat": "Mentions package name word without Python context. Likely non-Python or general English homonym."
+    },
+    {
+      "cve_id": "CVE-2012-5568",
+      "confidence": "uncertain",
+      "evidence_type": "bare_word_ambiguous",
+      "matches": [
+        {
+          "rule": "bare_word_no_context",
+          "packages": [
+            "requests"
+          ]
+        }
+      ],
+      "cvss_score": 5.0,
+      "published": "2012-11-30T19:55:01.893",
+      "description_preview": "Apache Tomcat through 7.0.x allows remote attackers to cause a denial of service (daemon outage) via partial HTTP requests, as demonstrated by Slowloris.",
+      "caveat": "Mentions package name word without Python context. Likely non-Python or general English homonym."
+    },
+    {
+      "cve_id": "CVE-2018-1270",
+      "confidence": "uncertain",
+      "evidence_type": "bare_word_ambiguous",
+      "matches": [
+        {
+          "rule": "bare_word_no_context",
+          "packages": [
+            "websocket"
+          ]
+        }
+      ],
+      "cvss_score": 9.8,
+      "published": "2018-04-06T13:29:00.453",
+      "description_preview": "Spring Framework, versions 5.0 prior to 5.0.5 and versions 4.3 prior to 4.3.15 and older unsupported versions, allow applications to expose STOMP over WebSocket",
+      "caveat": "Mentions package name word without Python context. Likely non-Python or general English homonym."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "info": {
+    "author": null,
+    "author_email": null,
+    "classifiers": [],
+    "description": "Numerical arrays for Python (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "nunlib",
+    "package_url": "https://pypi.org/project/nunlib/",
+    "project_url": "https://pypi.org/project/nunlib/",
+    "project_urls": null,
+    "release_url": "https://pypi.org/project/nunlib/1.2.0/",
+    "requires_dist": [
+      "numlib"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Numerical arrays for Python (DEMO DATA)",
+    "version": "1.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1001,
+  "releases": {
+    "1.2.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "nunlib-1.2.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2025-12-01T03:00:00.000000Z",
+        "url": "https://files.example.invalid/nunlib-1.2.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  },
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "nunlib-1.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2025-12-01T03:00:00.000000Z",
+      "url": "https://files.example.invalid/nunlib-1.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,4 @@
+﻿Mục tiêu,Nội dung,Ảnh hưởng khi cài gói mạo danh
+Tính bí mật,Chỉ người có quyền mới đọc được thông tin,"Đọc và gửi ra ngoài mật khẩu, khóa API, biến môi trường"
+Tính toàn vẹn,Thông tin không bị sửa đổi trái phép,Sửa mã nguồn hoặc chèn mã vào sản phẩm được dựng trên máy đã nhiễm
+Tính sẵn sàng,Hệ thống hoạt động được khi cần,"Xóa file, chiếm tài nguyên hoặc làm ứng dụng ngừng chạy"

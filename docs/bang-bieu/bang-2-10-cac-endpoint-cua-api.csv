@@ -1,0 +1,8 @@
+﻿Phương thức,Đường dẫn,Chức năng
+GET,/health,Trạng thái và thống kê của bộ dữ liệu đang dùng
+GET,/packages,"Danh sách gói, có tìm kiếm và phân trang"
+GET,/packages/{name},"Metadata, release và phụ thuộc của một gói"
+GET,/packages/{name}/risk,Điểm và lời giải thích
+GET,/packages/{name}/graph,"Đồ thị lân cận, giới hạn độ sâu và số đỉnh"
+GET,/experiments,Danh sách các lần chạy thí nghiệm
+POST,/reviews,Ghi kết luận của chuyên viên

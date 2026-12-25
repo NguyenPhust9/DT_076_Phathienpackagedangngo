@@ -1,0 +1,51 @@
+{
+  "info": {
+    "author": "Yara Parse",
+    "author_email": "yara@example.org",
+    "classifiers": [],
+    "description": "YAML parser and emitter (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "yamlparse",
+    "package_url": "https://pypi.org/project/yamlparse/",
+    "project_url": "https://pypi.org/project/yamlparse/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/yamlparse",
+      "Source": "https://git.example.org/yamlparse/yamlparse"
+    },
+    "release_url": "https://pypi.org/project/yamlparse/2.2.0/",
+    "requires_dist": [
+      "cliutils>=1.0; extra == 'cli'"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "YAML parser and emitter (DEMO DATA)",
+    "version": "2.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "yamlparse-2.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-03-03T10:00:00.000000Z",
+      "url": "https://files.example.invalid/yamlparse-2.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

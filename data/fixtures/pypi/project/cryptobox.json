@@ -1,0 +1,98 @@
+{
+  "info": {
+    "author": "Crypto Team",
+    "author_email": "security@cryptobox.example.org",
+    "classifiers": [],
+    "description": "Cryptographic recipes and primitives (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "Apache-2.0",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "cryptobox",
+    "package_url": "https://pypi.org/project/cryptobox/",
+    "project_url": "https://pypi.org/project/cryptobox/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/cryptobox",
+      "Source": "https://git.example.org/cryptobox/cryptobox"
+    },
+    "release_url": "https://pypi.org/project/cryptobox/4.1.0/",
+    "requires_dist": [
+      "cffilite>=1.12; platform_python_implementation != 'PyPy'"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Cryptographic recipes and primitives (DEMO DATA)",
+    "version": "4.1.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1003,
+  "releases": {
+    "4.0.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "cryptobox-4.0.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2021-05-05T10:00:00.000000Z",
+        "url": "https://files.example.invalid/cryptobox-4.0.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "4.0.1": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "cryptobox-4.0.1-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2021-06-01T10:00:00.000000Z",
+        "url": "https://files.example.invalid/cryptobox-4.0.1-py3-none-any.whl",
+        "yanked": true,
+        "yanked_reason": "DEMO: yanked"
+      }
+    ],
+    "4.1.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "cryptobox-4.1.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2023-04-04T10:00:00.000000Z",
+        "url": "https://files.example.invalid/cryptobox-4.1.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  },
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "cryptobox-4.1.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-04-04T10:00:00.000000Z",
+      "url": "https://files.example.invalid/cryptobox-4.1.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

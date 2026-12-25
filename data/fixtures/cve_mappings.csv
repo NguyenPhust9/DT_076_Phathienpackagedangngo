@@ -1,0 +1,6 @@
+cve_id,project,affected_specifier,evidence_source,evidence_url,reviewer,verified,confidence,recorded_at
+CVE-2099-0001,httpkit,<2.0.0,manual_review,https://example.invalid/demo-advisory/0001,demo-reviewer,true,high,2025-01-01T00:00:00Z
+CVE-2099-0002,numlib,">=1.0,<1.2",manual_review,https://example.invalid/demo-advisory/0002,demo-reviewer,true,medium,2025-01-01T00:00:00Z
+CVE-2099-0003,cryptobox,<4.1.0,manual_review,https://example.invalid/demo-advisory/0003,demo-reviewer,true,high,2025-01-01T00:00:00Z
+CVE-2099-0004,yamlparse,,name_mention_only,,,false,low,2025-01-01T00:00:00Z
+CVE-2099-0006,jsonfast,<=1.1.0,manual_review,https://example.invalid/demo-advisory/0006,demo-reviewer,true,high,2026-06-02T00:00:00Z

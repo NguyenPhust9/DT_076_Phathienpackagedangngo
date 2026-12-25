@@ -1,0 +1,49 @@
+{
+  "info": {
+    "author": "Stream Dev",
+    "author_email": "stream@example.org",
+    "classifiers": [],
+    "description": "Another YAML parser with streaming (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "yamlparser",
+    "package_url": "https://pypi.org/project/yamlparser/",
+    "project_url": "https://pypi.org/project/yamlparser/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/yamlparser",
+      "Source": "https://git.example.org/streamdev/yamlparser"
+    },
+    "release_url": "https://pypi.org/project/yamlparser/1.0.0/",
+    "requires_dist": [],
+    "requires_python": ">=3.8",
+    "summary": "Another YAML parser with streaming (DEMO DATA)",
+    "version": "1.0.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "yamlparser-1.0.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2022-08-08T10:00:00.000000Z",
+      "url": "https://files.example.invalid/yamlparser-1.0.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

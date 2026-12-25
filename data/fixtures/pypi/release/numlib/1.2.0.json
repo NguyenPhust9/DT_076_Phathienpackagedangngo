@@ -1,0 +1,51 @@
+{
+  "info": {
+    "author": "Numlib Developers",
+    "author_email": "dev@numlib.example.org",
+    "classifiers": [],
+    "description": "Numerical arrays for Python (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "BSD-3-Clause",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "numlib",
+    "package_url": "https://pypi.org/project/numlib/",
+    "project_url": "https://pypi.org/project/numlib/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/numlib",
+      "Source": "https://git.example.org/numlib/numlib"
+    },
+    "release_url": "https://pypi.org/project/numlib/1.2.0/",
+    "requires_dist": [
+      "testrunner>=7; extra == 'test'"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Numerical arrays for Python (DEMO DATA)",
+    "version": "1.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1000,
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "numlib-1.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2022-11-11T10:00:00.000000Z",
+      "url": "https://files.example.invalid/numlib-1.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

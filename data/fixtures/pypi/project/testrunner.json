@@ -1,0 +1,99 @@
+{
+  "info": {
+    "author": "Test Team",
+    "author_email": "tests@example.org",
+    "classifiers": [],
+    "description": "Simple powerful testing (DEMO DATA)\n\nDEMO DATA - fictional package.",
+    "downloads": {
+      "last_day": -1,
+      "last_month": -1,
+      "last_week": -1
+    },
+    "home_page": null,
+    "keywords": "demo",
+    "license": "MIT",
+    "maintainer": null,
+    "maintainer_email": null,
+    "name": "testrunner",
+    "package_url": "https://pypi.org/project/testrunner/",
+    "project_url": "https://pypi.org/project/testrunner/",
+    "project_urls": {
+      "Documentation": "https://docs.example.org/testrunner",
+      "Source": "https://git.example.org/testrunner/testrunner"
+    },
+    "release_url": "https://pypi.org/project/testrunner/7.2.0/",
+    "requires_dist": [
+      "cliutils>=1.1",
+      "numlib>=1.0; extra == 'numeric'"
+    ],
+    "requires_python": ">=3.8",
+    "summary": "Simple powerful testing (DEMO DATA)",
+    "version": "7.2.0",
+    "yanked": false,
+    "yanked_reason": null
+  },
+  "last_serial": 1003,
+  "releases": {
+    "7.0.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "testrunner-7.0.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2021-01-01T10:00:00.000000Z",
+        "url": "https://files.example.invalid/testrunner-7.0.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "7.1.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "testrunner-7.1.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2022-01-01T10:00:00.000000Z",
+        "url": "https://files.example.invalid/testrunner-7.1.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ],
+    "7.2.0": [
+      {
+        "digests": {
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "filename": "testrunner-7.2.0-py3-none-any.whl",
+        "packagetype": "bdist_wheel",
+        "python_version": "py3",
+        "size": 1000,
+        "upload_time_iso_8601": "2023-01-01T10:00:00.000000Z",
+        "url": "https://files.example.invalid/testrunner-7.2.0-py3-none-any.whl",
+        "yanked": false,
+        "yanked_reason": null
+      }
+    ]
+  },
+  "urls": [
+    {
+      "digests": {
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "filename": "testrunner-7.2.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "python_version": "py3",
+      "size": 1000,
+      "upload_time_iso_8601": "2023-01-01T10:00:00.000000Z",
+      "url": "https://files.example.invalid/testrunner-7.2.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+    }
+  ],
+  "vulnerabilities": []
+}

@@ -1,0 +1,82 @@
+{
+  "format": "NVD_CVE",
+  "resultsPerPage": 2,
+  "startIndex": 0,
+  "timestamp": "2026-10-11T00:00:00.000",
+  "totalResults": 2,
+  "version": "2.0",
+  "vulnerabilities": [
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): cryptobox before 4.1.0 uses weak defaults (re-analysed)."
+          }
+        ],
+        "id": "CVE-2099-0003",
+        "lastModified": "2024-05-01T10:00:00.000",
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 6.5,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "version": "3.1"
+              },
+              "source": "nvd@nist.gov",
+              "type": "Primary"
+            }
+          ]
+        },
+        "published": "2021-07-01T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://git.example.org/cryptobox/cryptobox/pull/7"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Modified",
+        "weaknesses": []
+      }
+    },
+    {
+      "cve": {
+        "configurations": [],
+        "descriptions": [
+          {
+            "lang": "en",
+            "value": "DEMO DATA (fictional): jsonfast up to 1.1.0 (published AFTER fixture cutoff)."
+          }
+        ],
+        "id": "CVE-2099-0006",
+        "lastModified": "2026-06-01T10:00:00.000",
+        "metrics": {
+          "cvssMetricV31": [
+            {
+              "cvssData": {
+                "baseScore": 9.8,
+                "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+                "version": "3.1"
+              },
+              "source": "nvd@nist.gov",
+              "type": "Primary"
+            }
+          ]
+        },
+        "published": "2026-06-01T10:00:00.000",
+        "references": [
+          {
+            "source": "demo@example.org",
+            "url": "https://git.example.org/jsonfast/jsonfast/issues/9"
+          }
+        ],
+        "sourceIdentifier": "demo@example.org",
+        "vulnStatus": "Analyzed",
+        "weaknesses": []
+      }
+    }
+  ]
+}

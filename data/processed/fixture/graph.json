@@ -1,0 +1,2447 @@
+{
+ "edges": [
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutil",
+   "target": "release:cliutil@0.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutil",
+   "target": "release:cliutil@0.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutil",
+   "target": "release:cliutil@0.3.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutils",
+   "target": "release:cliutils@0.9.legacy",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutils",
+   "target": "release:cliutils@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutils",
+   "target": "release:cliutils@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cliutils",
+   "target": "release:cliutils@1.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "affected_specifier": "<4.1.0",
+   "confidence": "high",
+   "evidence_url": "https://example.invalid/demo-advisory/0003",
+   "key": "AFFECTED_BY",
+   "reviewer": "demo-reviewer",
+   "source": "project:cryptobox",
+   "target": "cve:CVE-2099-0003",
+   "type": "AFFECTED_BY"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptobox",
+   "target": "release:cryptobox@4.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptobox",
+   "target": "release:cryptobox@4.0.1",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptobox",
+   "target": "release:cryptobox@4.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptoboxx",
+   "target": "release:cryptoboxx@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptoboxx",
+   "target": "release:cryptoboxx@1.0.1",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptobx",
+   "target": "release:cryptobx@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:cryptobx",
+   "target": "release:cryptobx@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:data-frames",
+   "target": "release:data-frames@0.0.1",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:data-frames",
+   "target": "release:data-frames@0.0.2",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes",
+   "target": "release:dataframes@0.9.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes",
+   "target": "release:dataframes@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes",
+   "target": "release:dataframes@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes-plus",
+   "target": "release:dataframes-plus@2.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes-plus",
+   "target": "release:dataframes-plus@2.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:dataframes-plus",
+   "target": "release:dataframes-plus@2.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:geodata",
+   "target": "release:geodata@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:geodata",
+   "target": "release:geodata@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:htpkit",
+   "target": "release:htpkit@0.0.1",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "affected_specifier": "<2.0.0",
+   "confidence": "high",
+   "evidence_url": "https://example.invalid/demo-advisory/0001",
+   "key": "AFFECTED_BY",
+   "reviewer": "demo-reviewer",
+   "source": "project:httpkit",
+   "target": "cve:CVE-2099-0001",
+   "type": "AFFECTED_BY"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpkit",
+   "target": "release:httpkit@1.8.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpkit",
+   "target": "release:httpkit@1.9.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpkit",
+   "target": "release:httpkit@2.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpkit-async",
+   "target": "release:httpkit-async@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpkit-async",
+   "target": "release:httpkit-async@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:httpklt",
+   "target": "release:httpklt@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc",
+   "target": "release:imageproc@5.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc",
+   "target": "release:imageproc@5.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc",
+   "target": "release:imageproc@5.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc2",
+   "target": "release:imageproc2@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc2",
+   "target": "release:imageproc2@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:imageproc2",
+   "target": "release:imageproc2@1.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:jsonfast",
+   "target": "release:jsonfast@0.9.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:jsonfast",
+   "target": "release:jsonfast@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:jsonfast",
+   "target": "release:jsonfast@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:jsonfsat",
+   "target": "release:jsonfsat@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "affected_specifier": ">=1.0,<1.2",
+   "confidence": "medium",
+   "evidence_url": "https://example.invalid/demo-advisory/0002",
+   "key": "AFFECTED_BY",
+   "reviewer": "demo-reviewer",
+   "source": "project:numlib",
+   "target": "cve:CVE-2099-0002",
+   "type": "AFFECTED_BY"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib",
+   "target": "release:numlib@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib",
+   "target": "release:numlib@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib",
+   "target": "release:numlib@1.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib-extensions",
+   "target": "release:numlib-extensions@0.5.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib-extensions",
+   "target": "release:numlib-extensions@0.6.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:numlib-extensions",
+   "target": "release:numlib-extensions@0.7.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:nunlib",
+   "target": "release:nunlib@1.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:pyhttpkit",
+   "target": "release:pyhttpkit@0.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:pyhttpkit",
+   "target": "release:pyhttpkit@0.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunner",
+   "target": "release:testrunner@7.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunner",
+   "target": "release:testrunner@7.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunner",
+   "target": "release:testrunner@7.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunner-cov",
+   "target": "release:testrunner-cov@3.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunner-cov",
+   "target": "release:testrunner-cov@4.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:testrunnner",
+   "target": "release:testrunnner@7.2.1",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webframe",
+   "target": "release:webframe@3.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webframe",
+   "target": "release:webframe@3.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webframe",
+   "target": "release:webframe@3.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webframe-auth",
+   "target": "release:webframe-auth@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webframe-auth",
+   "target": "release:webframe-auth@1.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:webfrarne",
+   "target": "release:webfrarne@0.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yaml-parse",
+   "target": "release:yaml-parse@2.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparse",
+   "target": "release:yamlparse@2.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparse",
+   "target": "release:yamlparse@2.1.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparse",
+   "target": "release:yamlparse@2.2.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparser",
+   "target": "release:yamlparser@0.8.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparser",
+   "target": "release:yamlparser@0.9.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "key": "HAS_RELEASE",
+   "source": "project:yamlparser",
+   "target": "release:yamlparser@1.0.0",
+   "type": "HAS_RELEASE"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:yamlparse>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "yamlparse>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cliutils@1.1.0",
+   "specifier": ">=2.0",
+   "target": "project:yamlparse",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:yamlparse>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "yamlparse>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cliutils@1.2.0",
+   "specifier": ">=2.0",
+   "target": "project:yamlparse",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cffilite>=1.12",
+   "marker": null,
+   "optional": false,
+   "raw": "cffilite>=1.12",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cryptobox@4.0.0",
+   "specifier": ">=1.12",
+   "target": "project:cffilite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cffilite>=1.12",
+   "marker": null,
+   "optional": false,
+   "raw": "cffilite>=1.12",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cryptobox@4.0.1",
+   "specifier": ">=1.12",
+   "target": "project:cffilite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cffilite>=1.12; platform_python_implementation != 'PyPy'",
+   "marker": "platform_python_implementation != \"PyPy\"",
+   "optional": false,
+   "raw": "cffilite>=1.12; platform_python_implementation != 'PyPy'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cryptobox@4.1.0",
+   "specifier": ">=1.12",
+   "target": "project:cffilite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cryptobox",
+   "marker": null,
+   "optional": false,
+   "raw": "cryptobox",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cryptoboxx@1.0.0",
+   "specifier": "",
+   "target": "project:cryptobox",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cryptobox",
+   "marker": null,
+   "optional": false,
+   "raw": "cryptobox",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:cryptoboxx@1.0.1",
+   "specifier": "",
+   "target": "project:cryptobox",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:dataframes>=0.9",
+   "marker": null,
+   "optional": false,
+   "raw": "dataframes>=0.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes-plus@2.0.0",
+   "specifier": ">=0.9",
+   "target": "project:dataframes",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:dataframes>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "dataframes>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes-plus@2.1.0",
+   "specifier": ">=1.0",
+   "target": "project:dataframes",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:dataframes>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "dataframes>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes-plus@2.2.0",
+   "specifier": ">=1.1",
+   "target": "project:dataframes",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes@0.9.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes@1.0.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:tzlite",
+   "marker": null,
+   "optional": false,
+   "raw": "tzlite",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes@1.0.0",
+   "specifier": "",
+   "target": "project:tzlite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib<2,>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib<2,>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes@1.1.0",
+   "specifier": "<2,>=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:tzlite>=2020.1",
+   "marker": null,
+   "optional": false,
+   "raw": "tzlite>=2020.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:dataframes@1.1.0",
+   "specifier": ">=2020.1",
+   "target": "project:tzlite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:dataframes>=0.9",
+   "marker": null,
+   "optional": false,
+   "raw": "dataframes>=0.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:geodata@1.0.0",
+   "specifier": ">=0.9",
+   "target": "project:dataframes",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:geodata@1.0.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:dataframes>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "dataframes>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:geodata@1.1.0",
+   "specifier": ">=1.0",
+   "target": "project:dataframes",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:geodata@1.1.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:htpkit@0.0.1",
+   "specifier": ">=2.0",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:asyncloop>=0.5",
+   "marker": null,
+   "optional": false,
+   "raw": "asyncloop>=0.5",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit-async@1.0.0",
+   "specifier": ">=0.5",
+   "target": "project:asyncloop",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=1.9",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=1.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit-async@1.0.0",
+   "specifier": ">=1.9",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:asyncloop>=0.6",
+   "marker": null,
+   "optional": false,
+   "raw": "asyncloop>=0.6",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit-async@1.1.0",
+   "specifier": ">=0.6",
+   "target": "project:asyncloop",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit-async@1.1.0",
+   "specifier": ">=2.0",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:certbundle>=2020.1",
+   "marker": null,
+   "optional": false,
+   "raw": "certbundle>=2020.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@1.8.0",
+   "specifier": ">=2020.1",
+   "target": "project:certbundle",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:charsetdetect<4,>=2",
+   "marker": null,
+   "optional": false,
+   "raw": "charsetdetect<4,>=2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@1.8.0",
+   "specifier": "<4,>=2",
+   "target": "project:charsetdetect",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:certbundle>=2020.1",
+   "marker": null,
+   "optional": false,
+   "raw": "certbundle>=2020.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@1.9.0",
+   "specifier": ">=2020.1",
+   "target": "project:certbundle",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:charsetdetect<4,>=2",
+   "marker": null,
+   "optional": false,
+   "raw": "charsetdetect<4,>=2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@1.9.0",
+   "specifier": "<4,>=2",
+   "target": "project:charsetdetect",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:certbundle>=2022.1",
+   "marker": null,
+   "optional": false,
+   "raw": "certbundle>=2022.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@2.0.0",
+   "specifier": ">=2022.1",
+   "target": "project:certbundle",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:charsetdetect<5,>=3",
+   "marker": null,
+   "optional": false,
+   "raw": "charsetdetect<5,>=3",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@2.0.0",
+   "specifier": "<5,>=3",
+   "target": "project:charsetdetect",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:socksproxy>=1.0; extra == 'socks'",
+   "marker": "extra == \"socks\"",
+   "optional": true,
+   "raw": "socksproxy>=1.0; extra == 'socks'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpkit@2.0.0",
+   "specifier": ">=1.0",
+   "target": "project:socksproxy",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:httpklt@1.0.0",
+   "specifier": "",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc2@1.0.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc2@1.1.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.2",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc2@1.2.0",
+   "specifier": ">=1.2",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc@5.0.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc@5.1.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:colorspace>=0.3",
+   "marker": null,
+   "optional": false,
+   "raw": "colorspace>=0.3",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc@5.2.0",
+   "specifier": ">=0.3",
+   "target": "project:colorspace",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.2",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:imageproc@5.2.0",
+   "specifier": ">=1.2",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:numlib-extensions@0.5.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:numlib-extensions@0.6.0",
+   "specifier": ">=1.1",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.2",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib>=1.2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:numlib-extensions@0.7.0",
+   "specifier": ">=1.2",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:testrunner>=7; extra == 'test'",
+   "marker": "extra == \"test\"",
+   "optional": true,
+   "raw": "testrunner>=7; extra == 'test'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:numlib@1.2.0",
+   "specifier": ">=7",
+   "target": "project:testrunner",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib",
+   "marker": null,
+   "optional": false,
+   "raw": "numlib",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:nunlib@1.2.0",
+   "specifier": "",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=1.9",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=1.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:pyhttpkit@0.1.0",
+   "specifier": ">=1.9",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:pyhttpkit@0.2.0",
+   "specifier": ">=2.0",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:testrunner>=7.0",
+   "marker": null,
+   "optional": false,
+   "raw": "testrunner>=7.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner-cov@3.0.0",
+   "specifier": ">=7.0",
+   "target": "project:testrunner",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:testrunner>=7.1",
+   "marker": null,
+   "optional": false,
+   "raw": "testrunner>=7.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner-cov@4.0.0",
+   "specifier": ">=7.1",
+   "target": "project:testrunner",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cliutils>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "cliutils>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner@7.0.0",
+   "specifier": ">=1.0",
+   "target": "project:cliutils",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cliutils>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "cliutils>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner@7.1.0",
+   "specifier": ">=1.0",
+   "target": "project:cliutils",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0; extra == 'numeric'",
+   "marker": "extra == \"numeric\"",
+   "optional": true,
+   "raw": "numlib>=1.0; extra == 'numeric'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner@7.1.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cliutils>=1.1",
+   "marker": null,
+   "optional": false,
+   "raw": "cliutils>=1.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner@7.2.0",
+   "specifier": ">=1.1",
+   "target": "project:cliutils",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:numlib>=1.0; extra == 'numeric'",
+   "marker": "extra == \"numeric\"",
+   "optional": true,
+   "raw": "numlib>=1.0; extra == 'numeric'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:testrunner@7.2.0",
+   "specifier": ">=1.0",
+   "target": "project:numlib",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:webframe>=3.0",
+   "marker": null,
+   "optional": false,
+   "raw": "webframe>=3.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe-auth@1.0.0",
+   "specifier": ">=3.0",
+   "target": "project:webframe",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:webframe>=3.1",
+   "marker": null,
+   "optional": false,
+   "raw": "webframe>=3.1",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe-auth@1.1.0",
+   "specifier": ">=3.1",
+   "target": "project:webframe",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=1.8",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=1.8",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.0.0",
+   "specifier": ">=1.8",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:jsonfast>=0.9",
+   "marker": null,
+   "optional": false,
+   "raw": "jsonfast>=0.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.0.0",
+   "specifier": ">=0.9",
+   "target": "project:jsonfast",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=1.8",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=1.8",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.1.0",
+   "specifier": ">=1.8",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:jsonfast>=0.9",
+   "marker": null,
+   "optional": false,
+   "raw": "jsonfast>=0.9",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.1.0",
+   "specifier": ">=0.9",
+   "target": "project:jsonfast",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [
+    "speedups"
+   ],
+   "key": "DEPENDS_ON_REQUIREMENT:yamlparse[speedups]>=2.0; python_version >= '3.8'",
+   "marker": "python_version >= \"3.8\"",
+   "optional": false,
+   "raw": "yamlparse[speedups]>=2.0; python_version >= '3.8'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.1.0",
+   "specifier": ">=2.0",
+   "target": "project:yamlparse",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:httpkit>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "httpkit>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.2.0",
+   "specifier": ">=2.0",
+   "target": "project:httpkit",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:jsonfast>=1.0",
+   "marker": null,
+   "optional": false,
+   "raw": "jsonfast>=1.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.2.0",
+   "specifier": ">=1.0",
+   "target": "project:jsonfast",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [
+    "speedups"
+   ],
+   "key": "DEPENDS_ON_REQUIREMENT:yamlparse[speedups]>=2.0; python_version >= \"3.8\"",
+   "marker": "python_version >= \"3.8\"",
+   "optional": false,
+   "raw": "yamlparse[speedups]>=2.0; python_version >= \"3.8\"",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webframe@3.2.0",
+   "specifier": ">=2.0",
+   "target": "project:yamlparse",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:requestslite",
+   "marker": null,
+   "optional": false,
+   "raw": "requestslite",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webfrarne@0.1.0",
+   "specifier": "",
+   "target": "project:requestslite",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:webframe>=3.2",
+   "marker": null,
+   "optional": false,
+   "raw": "webframe>=3.2",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:webfrarne@0.1.0",
+   "specifier": ">=3.2",
+   "target": "project:webframe",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:yamlparse>=2.0",
+   "marker": null,
+   "optional": false,
+   "raw": "yamlparse>=2.0",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:yaml-parse@2.2.0",
+   "specifier": ">=2.0",
+   "target": "project:yamlparse",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cliutils>=1.0; extra == 'cli'",
+   "marker": "extra == \"cli\"",
+   "optional": true,
+   "raw": "cliutils>=1.0; extra == 'cli'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:yamlparse@2.1.0",
+   "specifier": ">=1.0",
+   "target": "project:cliutils",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  },
+  {
+   "extras": [],
+   "key": "DEPENDS_ON_REQUIREMENT:cliutils>=1.0; extra == 'cli'",
+   "marker": "extra == \"cli\"",
+   "optional": true,
+   "raw": "cliutils>=1.0; extra == 'cli'",
+   "resolution": "UNRESOLVED_RANGE",
+   "source": "release:yamlparse@2.2.0",
+   "specifier": ">=1.0",
+   "target": "project:cliutils",
+   "type": "DEPENDS_ON_REQUIREMENT"
+  }
+ ],
+ "legend": {
+  "edge_types": {
+   "AFFECTED_BY": "project -> CVE (verified mapping, affected range in attributes)",
+   "DEPENDS_ON_REQUIREMENT": "release -> project; version range NOT resolved",
+   "HAS_RELEASE": "project -> release"
+  },
+  "node_types": {
+   "cve": "CVE with VERIFIED mapping only",
+   "project": "PyPI project (normalized name)",
+   "release": "project version"
+  }
+ },
+ "meta": {
+  "data_cutoff": "2026-01-01T00:00:00+00:00",
+  "dataset": "fixture",
+  "demo": true,
+  "evidence_level": "DEMO_ONLY"
+ },
+ "nodes": [
+  {
+   "cve_id": "CVE-2099-0001",
+   "cvss_score": 7.5,
+   "cvss_version": "3.1",
+   "id": "cve:CVE-2099-0001",
+   "label": "CVE-2099-0001",
+   "status": "Analyzed",
+   "type": "cve"
+  },
+  {
+   "cve_id": "CVE-2099-0002",
+   "cvss_score": null,
+   "cvss_version": null,
+   "id": "cve:CVE-2099-0002",
+   "label": "CVE-2099-0002",
+   "status": "Awaiting Analysis",
+   "type": "cve"
+  },
+  {
+   "cve_id": "CVE-2099-0003",
+   "cvss_score": 6.5,
+   "cvss_version": "3.1",
+   "id": "cve:CVE-2099-0003",
+   "label": "CVE-2099-0003",
+   "status": "Modified",
+   "type": "cve"
+  },
+  {
+   "id": "project:asyncloop",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "asyncloop",
+   "name": "asyncloop",
+   "type": "project"
+  },
+  {
+   "id": "project:certbundle",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "certbundle",
+   "name": "certbundle",
+   "type": "project"
+  },
+  {
+   "id": "project:cffilite",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "cffilite",
+   "name": "cffilite",
+   "type": "project"
+  },
+  {
+   "id": "project:charsetdetect",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "charsetdetect",
+   "name": "charsetdetect",
+   "type": "project"
+  },
+  {
+   "id": "project:cliutil",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "cliutil",
+   "name": "cliutil",
+   "type": "project"
+  },
+  {
+   "id": "project:cliutils",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "cliutils",
+   "name": "cliutils",
+   "type": "project"
+  },
+  {
+   "id": "project:colorspace",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "colorspace",
+   "name": "colorspace",
+   "type": "project"
+  },
+  {
+   "id": "project:cryptobox",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "cryptobox",
+   "name": "cryptobox",
+   "type": "project"
+  },
+  {
+   "id": "project:cryptoboxx",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "cryptoboxx",
+   "name": "cryptoboxx",
+   "type": "project"
+  },
+  {
+   "id": "project:cryptobx",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "cryptobx",
+   "name": "cryptobx",
+   "type": "project"
+  },
+  {
+   "id": "project:data-frames",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "data-frames",
+   "name": "data-frames",
+   "type": "project"
+  },
+  {
+   "id": "project:dataframes",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "dataframes",
+   "name": "dataframes",
+   "type": "project"
+  },
+  {
+   "id": "project:dataframes-plus",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "dataframes-plus",
+   "name": "dataframes-plus",
+   "type": "project"
+  },
+  {
+   "id": "project:geodata",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "geodata",
+   "name": "geodata",
+   "type": "project"
+  },
+  {
+   "id": "project:htpkit",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "htpkit",
+   "name": "htpkit",
+   "type": "project"
+  },
+  {
+   "id": "project:httpkit",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "httpkit",
+   "name": "httpkit",
+   "type": "project"
+  },
+  {
+   "id": "project:httpkit-async",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "httpkit-async",
+   "name": "httpkit-async",
+   "type": "project"
+  },
+  {
+   "id": "project:httpklt",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "httpklt",
+   "name": "httpklt",
+   "type": "project"
+  },
+  {
+   "id": "project:imageproc",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "imageproc",
+   "name": "imageproc",
+   "type": "project"
+  },
+  {
+   "id": "project:imageproc2",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "imageproc2",
+   "name": "imageproc2",
+   "type": "project"
+  },
+  {
+   "id": "project:jsonfast",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "jsonfast",
+   "name": "jsonfast",
+   "type": "project"
+  },
+  {
+   "id": "project:jsonfsat",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "jsonfsat",
+   "name": "jsonfsat",
+   "type": "project"
+  },
+  {
+   "id": "project:numlib",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "numlib",
+   "name": "numlib",
+   "type": "project"
+  },
+  {
+   "id": "project:numlib-extensions",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "numlib-extensions",
+   "name": "numlib-extensions",
+   "type": "project"
+  },
+  {
+   "id": "project:nunlib",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "nunlib",
+   "name": "nunlib",
+   "type": "project"
+  },
+  {
+   "id": "project:pyhttpkit",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "pyhttpkit",
+   "name": "pyhttpkit",
+   "type": "project"
+  },
+  {
+   "id": "project:requestslite",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "requestslite",
+   "name": "requestslite",
+   "type": "project"
+  },
+  {
+   "id": "project:socksproxy",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "socksproxy",
+   "name": "socksproxy",
+   "type": "project"
+  },
+  {
+   "id": "project:testrunner",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "testrunner",
+   "name": "testrunner",
+   "type": "project"
+  },
+  {
+   "id": "project:testrunner-cov",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "testrunner-cov",
+   "name": "testrunner-cov",
+   "type": "project"
+  },
+  {
+   "id": "project:testrunnner",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "testrunnner",
+   "name": "testrunnner",
+   "type": "project"
+  },
+  {
+   "id": "project:tzlite",
+   "in_snapshot": false,
+   "is_reference": false,
+   "label": "tzlite",
+   "name": "tzlite",
+   "type": "project"
+  },
+  {
+   "id": "project:webframe",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "webframe",
+   "name": "webframe",
+   "type": "project"
+  },
+  {
+   "id": "project:webframe-auth",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "webframe-auth",
+   "name": "webframe-auth",
+   "type": "project"
+  },
+  {
+   "id": "project:webfrarne",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "webfrarne",
+   "name": "webfrarne",
+   "type": "project"
+  },
+  {
+   "id": "project:yaml-parse",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "yaml-parse",
+   "name": "yaml-parse",
+   "type": "project"
+  },
+  {
+   "id": "project:yamlparse",
+   "in_snapshot": true,
+   "is_reference": true,
+   "label": "yamlparse",
+   "name": "yamlparse",
+   "type": "project"
+  },
+  {
+   "id": "project:yamlparser",
+   "in_snapshot": true,
+   "is_reference": false,
+   "label": "yamlparser",
+   "name": "yamlparser",
+   "type": "project"
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutil@0.1.0",
+   "label": "cliutil==0.1.0",
+   "project": "cliutil",
+   "released_at": "2019-04-04T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.1.0",
+   "version_normalized": "0.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutil@0.2.0",
+   "label": "cliutil==0.2.0",
+   "project": "cliutil",
+   "released_at": "2021-04-04T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.2.0",
+   "version_normalized": "0.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutil@0.3.0",
+   "label": "cliutil==0.3.0",
+   "project": "cliutil",
+   "released_at": "2023-04-04T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.3.0",
+   "version_normalized": "0.3.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "absent",
+   "id": "release:cliutils@0.9.legacy",
+   "label": "cliutils==0.9.legacy",
+   "project": "cliutils",
+   "released_at": "2017-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.9.legacy",
+   "version_normalized": null,
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutils@1.0.0",
+   "label": "cliutils==1.0.0",
+   "project": "cliutils",
+   "released_at": "2018-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutils@1.1.0",
+   "label": "cliutils==1.1.0",
+   "project": "cliutils",
+   "released_at": "2020-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cliutils@1.2.0",
+   "label": "cliutils==1.2.0",
+   "project": "cliutils",
+   "released_at": "2023-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.2.0",
+   "version_normalized": "1.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptobox@4.0.0",
+   "label": "cryptobox==4.0.0",
+   "project": "cryptobox",
+   "released_at": "2021-05-05T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "4.0.0",
+   "version_normalized": "4.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptobox@4.0.1",
+   "label": "cryptobox==4.0.1",
+   "project": "cryptobox",
+   "released_at": "2021-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "4.0.1",
+   "version_normalized": "4.0.1",
+   "yanked": true
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptobox@4.1.0",
+   "label": "cryptobox==4.1.0",
+   "project": "cryptobox",
+   "released_at": "2023-04-04T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "4.1.0",
+   "version_normalized": "4.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptoboxx@1.0.0",
+   "label": "cryptoboxx==1.0.0",
+   "project": "cryptoboxx",
+   "released_at": "2025-12-28T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": true
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptoboxx@1.0.1",
+   "label": "cryptoboxx==1.0.1",
+   "project": "cryptoboxx",
+   "released_at": "2025-12-29T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.1",
+   "version_normalized": "1.0.1",
+   "yanked": true
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptobx@1.0.0",
+   "label": "cryptobx==1.0.0",
+   "project": "cryptobx",
+   "released_at": "2023-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:cryptobx@1.1.0",
+   "label": "cryptobx==1.1.0",
+   "project": "cryptobx",
+   "released_at": "2024-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:data-frames@0.0.1",
+   "label": "data-frames==0.0.1",
+   "project": "data-frames",
+   "released_at": "2025-09-01T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.0.1",
+   "version_normalized": "0.0.1",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:data-frames@0.0.2",
+   "label": "data-frames==0.0.2",
+   "project": "data-frames",
+   "released_at": "2025-09-02T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.0.2",
+   "version_normalized": "0.0.2",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes-plus@2.0.0",
+   "label": "dataframes-plus==2.0.0",
+   "project": "dataframes-plus",
+   "released_at": "2021-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.0.0",
+   "version_normalized": "2.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes-plus@2.1.0",
+   "label": "dataframes-plus==2.1.0",
+   "project": "dataframes-plus",
+   "released_at": "2022-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.1.0",
+   "version_normalized": "2.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes-plus@2.2.0",
+   "label": "dataframes-plus==2.2.0",
+   "project": "dataframes-plus",
+   "released_at": "2023-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.2.0",
+   "version_normalized": "2.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes@0.9.0",
+   "label": "dataframes==0.9.0",
+   "project": "dataframes",
+   "released_at": "2020-08-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.9.0",
+   "version_normalized": "0.9.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes@1.0.0",
+   "label": "dataframes==1.0.0",
+   "project": "dataframes",
+   "released_at": "2022-01-15T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:dataframes@1.1.0",
+   "label": "dataframes==1.1.0",
+   "project": "dataframes",
+   "released_at": "2023-07-20T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:geodata@1.0.0",
+   "label": "geodata==1.0.0",
+   "project": "geodata",
+   "released_at": "2020-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:geodata@1.1.0",
+   "label": "geodata==1.1.0",
+   "project": "geodata",
+   "released_at": "2023-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:htpkit@0.0.1",
+   "label": "htpkit==0.0.1",
+   "project": "htpkit",
+   "released_at": "2025-12-20T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.0.1",
+   "version_normalized": "0.0.1",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpkit-async@1.0.0",
+   "label": "httpkit-async==1.0.0",
+   "project": "httpkit-async",
+   "released_at": "2022-04-04T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpkit-async@1.1.0",
+   "label": "httpkit-async==1.1.0",
+   "project": "httpkit-async",
+   "released_at": "2023-10-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpkit@1.8.0",
+   "label": "httpkit==1.8.0",
+   "project": "httpkit",
+   "released_at": "2021-03-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.8.0",
+   "version_normalized": "1.8.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpkit@1.9.0",
+   "label": "httpkit==1.9.0",
+   "project": "httpkit",
+   "released_at": "2022-06-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.9.0",
+   "version_normalized": "1.9.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpkit@2.0.0",
+   "label": "httpkit==2.0.0",
+   "project": "httpkit",
+   "released_at": "2023-09-15T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.0.0",
+   "version_normalized": "2.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:httpklt@1.0.0",
+   "label": "httpklt==1.0.0",
+   "project": "httpklt",
+   "released_at": "2025-11-30T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc2@1.0.0",
+   "label": "imageproc2==1.0.0",
+   "project": "imageproc2",
+   "released_at": "2021-11-11T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc2@1.1.0",
+   "label": "imageproc2==1.1.0",
+   "project": "imageproc2",
+   "released_at": "2022-11-11T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc2@1.2.0",
+   "label": "imageproc2==1.2.0",
+   "project": "imageproc2",
+   "released_at": "2023-11-11T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.2.0",
+   "version_normalized": "1.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc@5.0.0",
+   "label": "imageproc==5.0.0",
+   "project": "imageproc",
+   "released_at": "2020-10-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 1,
+   "version": "5.0.0",
+   "version_normalized": "5.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc@5.1.0",
+   "label": "imageproc==5.1.0",
+   "project": "imageproc",
+   "released_at": "2022-10-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "5.1.0",
+   "version_normalized": "5.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:imageproc@5.2.0",
+   "label": "imageproc==5.2.0",
+   "project": "imageproc",
+   "released_at": "2023-10-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "5.2.0",
+   "version_normalized": "5.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "absent",
+   "id": "release:jsonfast@0.9.0",
+   "label": "jsonfast==0.9.0",
+   "project": "jsonfast",
+   "released_at": "2019-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.9.0",
+   "version_normalized": "0.9.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:jsonfast@1.0.0",
+   "label": "jsonfast==1.0.0",
+   "project": "jsonfast",
+   "released_at": "2022-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:jsonfast@1.1.0",
+   "label": "jsonfast==1.1.0",
+   "project": "jsonfast",
+   "released_at": "2023-09-09T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "absent",
+   "id": "release:jsonfsat@1.1.0",
+   "label": "jsonfsat==1.1.0",
+   "project": "jsonfsat",
+   "released_at": "2025-12-15T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib-extensions@0.5.0",
+   "label": "numlib-extensions==0.5.0",
+   "project": "numlib-extensions",
+   "released_at": "2021-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.5.0",
+   "version_normalized": "0.5.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib-extensions@0.6.0",
+   "label": "numlib-extensions==0.6.0",
+   "project": "numlib-extensions",
+   "released_at": "2022-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.6.0",
+   "version_normalized": "0.6.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib-extensions@0.7.0",
+   "label": "numlib-extensions==0.7.0",
+   "project": "numlib-extensions",
+   "released_at": "2023-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.7.0",
+   "version_normalized": "0.7.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib@1.0.0",
+   "label": "numlib==1.0.0",
+   "project": "numlib",
+   "released_at": "2019-01-10T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib@1.1.0",
+   "label": "numlib==1.1.0",
+   "project": "numlib",
+   "released_at": "2020-05-05T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:numlib@1.2.0",
+   "label": "numlib==1.2.0",
+   "project": "numlib",
+   "released_at": "2022-11-11T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.2.0",
+   "version_normalized": "1.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:nunlib@1.2.0",
+   "label": "nunlib==1.2.0",
+   "project": "nunlib",
+   "released_at": "2025-12-01T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.2.0",
+   "version_normalized": "1.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:pyhttpkit@0.1.0",
+   "label": "pyhttpkit==0.1.0",
+   "project": "pyhttpkit",
+   "released_at": "2024-05-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.1.0",
+   "version_normalized": "0.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:pyhttpkit@0.2.0",
+   "label": "pyhttpkit==0.2.0",
+   "project": "pyhttpkit",
+   "released_at": "2025-06-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.2.0",
+   "version_normalized": "0.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunner-cov@3.0.0",
+   "label": "testrunner-cov==3.0.0",
+   "project": "testrunner-cov",
+   "released_at": "2021-03-03T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "3.0.0",
+   "version_normalized": "3.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunner-cov@4.0.0",
+   "label": "testrunner-cov==4.0.0",
+   "project": "testrunner-cov",
+   "released_at": "2023-03-03T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "4.0.0",
+   "version_normalized": "4.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunner@7.0.0",
+   "label": "testrunner==7.0.0",
+   "project": "testrunner",
+   "released_at": "2021-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "7.0.0",
+   "version_normalized": "7.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunner@7.1.0",
+   "label": "testrunner==7.1.0",
+   "project": "testrunner",
+   "released_at": "2022-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "7.1.0",
+   "version_normalized": "7.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunner@7.2.0",
+   "label": "testrunner==7.2.0",
+   "project": "testrunner",
+   "released_at": "2023-01-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "7.2.0",
+   "version_normalized": "7.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:testrunnner@7.2.1",
+   "label": "testrunnner==7.2.1",
+   "project": "testrunnner",
+   "released_at": "2025-12-05T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "7.2.1",
+   "version_normalized": "7.2.1",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webframe-auth@1.0.0",
+   "label": "webframe-auth==1.0.0",
+   "project": "webframe-auth",
+   "released_at": "2021-07-07T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webframe-auth@1.1.0",
+   "label": "webframe-auth==1.1.0",
+   "project": "webframe-auth",
+   "released_at": "2023-07-07T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.1.0",
+   "version_normalized": "1.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webframe@3.0.0",
+   "label": "webframe==3.0.0",
+   "project": "webframe",
+   "released_at": "2020-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "3.0.0",
+   "version_normalized": "3.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webframe@3.1.0",
+   "label": "webframe==3.1.0",
+   "project": "webframe",
+   "released_at": "2022-02-02T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "3.1.0",
+   "version_normalized": "3.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webframe@3.2.0",
+   "label": "webframe==3.2.0",
+   "project": "webframe",
+   "released_at": "2023-12-01T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "3.2.0",
+   "version_normalized": "3.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:webfrarne@0.1.0",
+   "label": "webfrarne==0.1.0",
+   "project": "webfrarne",
+   "released_at": "2025-10-15T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.1.0",
+   "version_normalized": "0.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yaml-parse@2.2.0",
+   "label": "yaml-parse==2.2.0",
+   "project": "yaml-parse",
+   "released_at": "2025-11-11T03:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.2.0",
+   "version_normalized": "2.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparse@2.0.0",
+   "label": "yamlparse==2.0.0",
+   "project": "yamlparse",
+   "released_at": "2019-03-03T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.0.0",
+   "version_normalized": "2.0.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparse@2.1.0",
+   "label": "yamlparse==2.1.0",
+   "project": "yamlparse",
+   "released_at": "2021-03-03T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.1.0",
+   "version_normalized": "2.1.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparse@2.2.0",
+   "label": "yamlparse==2.2.0",
+   "project": "yamlparse",
+   "released_at": "2023-03-03T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "2.2.0",
+   "version_normalized": "2.2.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparser@0.8.0",
+   "label": "yamlparser==0.8.0",
+   "project": "yamlparser",
+   "released_at": "2018-08-08T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.8.0",
+   "version_normalized": "0.8.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparser@0.9.0",
+   "label": "yamlparser==0.9.0",
+   "project": "yamlparser",
+   "released_at": "2020-08-08T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "0.9.0",
+   "version_normalized": "0.9.0",
+   "yanked": false
+  },
+  {
+   "deps_metadata_status": "present",
+   "id": "release:yamlparser@1.0.0",
+   "label": "yamlparser==1.0.0",
+   "project": "yamlparser",
+   "released_at": "2022-08-08T10:00:00Z",
+   "type": "release",
+   "unparsed_requirements": 0,
+   "version": "1.0.0",
+   "version_normalized": "1.0.0",
+   "yanked": false
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+# Experiment protocol (declared before running; see docs/research_protocol.md)
+evaluation:
+  seeds: [42, 123, 2026]
+  n_folds: 3
+  k_values: [5, 10, 20]
+  bootstrap_iterations: 1000
+  bootstrap_ci: 0.95
+  min_labeled_for_research: 30          # below this, results carry a SMALL_SAMPLE caution
+  leakage_similarity_warning: 0.95
+  synthetic_typos_per_reference: 3      # SYNTHETIC_SMOKE_ONLY set
+  variants: [A, A+graph, B, C, D]
+  update_time_changed_projects: 1
+
